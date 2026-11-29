@@ -7,13 +7,33 @@
     "FRED: 5 releases (EUA) — 2026-12-01 Job Openings and Labor Turnover Survey; 2026-12-02 Gross Domestic Product by County; 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 0 eventos"
+    "ForexFactory: 10 eventos"
   ],
   "byCurrency": {
     "USD": {
       "date": "2026-12-01",
       "title": "Job Openings and Labor Turnover Survey",
       "forecast": ""
+    },
+    "JPY": {
+      "date": "2026-11-30",
+      "title": "BOJ Gov Ueda Speaks",
+      "forecast": ""
+    },
+    "CAD": {
+      "date": "2026-11-30",
+      "title": "GDP m/m",
+      "forecast": "-0.1%"
+    },
+    "AUD": {
+      "date": "2026-12-01",
+      "title": "RBA Gov Bullock Speaks",
+      "forecast": ""
+    },
+    "CHF": {
+      "date": "2026-12-02",
+      "title": "CPI m/m",
+      "forecast": "-0.3%"
     }
   }
 }
