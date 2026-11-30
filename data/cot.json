@@ -1,16 +1,16 @@
 {
-  "asof": "2026-11-17",
+  "asof": "2026-11-24",
   "source": "CFTC Commitments of Traders (Legacy Futures-Only)",
   "status": "ok",
   "report": "noncommercial net (large speculators)",
   "byAsset": {
     "EURUSD": {
       "pts": -1,
-      "index": 4
+      "index": 10
     },
     "GBPUSD": {
       "pts": -1,
-      "index": 30
+      "index": 28
     },
     "AUDUSD": {
       "pts": -1,
@@ -46,31 +46,31 @@
     },
     "EURCHF": {
       "pts": -1,
-      "index": 4
+      "index": 10
     },
     "XAUUSD": {
       "pts": -1,
-      "index": 19
+      "index": 14
     },
     "XAGUSD": {
-      "pts": -1,
-      "index": 11
+      "pts": -2,
+      "index": 6
     },
     "USOIL": {
       "pts": -2,
-      "index": 9
+      "index": 5
     },
     "US500": {
       "pts": 0,
-      "index": 41
+      "index": 53
     },
     "USTEC": {
       "pts": 0,
-      "index": 45
+      "index": 55
     },
     "US30": {
-      "pts": 0,
-      "index": 59
+      "pts": 1,
+      "index": 63
     }
   }
 }
