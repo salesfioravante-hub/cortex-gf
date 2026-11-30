@@ -1,9 +1,23 @@
 {
-  "asof": "2026-11-29",
+  "asof": "2026-11-30",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Payment and Settlement Statistics (Oct.)",
+      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Speech by Governor UEDA in Nagoya (Japan's Economy and Monetary Policy)",
+      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261130a.htm",
+      "date": "2026-11-30"
+    },
     {
       "cur": "EUR",
       "source": "BCE",
@@ -68,13 +82,6 @@
       "date": "2026-11-26"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Speech by Board Member TAMURA in Yamanashi (Economic Activity, Prices, and Monetary Policy in Japan)",
-      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261126a.htm",
-      "date": "2026-11-26"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -96,13 +103,6 @@
       "date": "2026-11-25"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261120.xlsx",
-      "date": "2026-11-25"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -118,6 +118,76 @@
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Germany October import prices +1.8% vs +1.1% m/m expected",
+      "link": "https://investinglive.com/news/germany-october-import-prices-1-8-vs-1-1-m-m-expected/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Germany October retail sales +0.5% vs +1.5% m/m expected",
+      "link": "https://investinglive.com/news/germany-october-retail-sales-0-5-vs-1-5-m-m-expected/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX option expiries for 30 November 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-30-november-10am-new-york-cut/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China takes another small step towards monetary easing as yuan holds firm",
+      "link": "https://investinglive.com/news/china-takes-another-small-step-towards-monetary-easing-as-yuan-holds-firm/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "BOJ governor Ueda says that his comments today aren't intended to signal anything on December meeting",
+      "link": "https://investinglive.com/central-banks/boj-governor-ueda-says-that-his-comments-today-aren-t-intended-to-signal-anything-on-december-meeting/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated",
+      "link": "https://investinglive.com/news/trump-helped-bring-nvidia-s-ceo-back-but-washington-is-making-its-business-more-complicated/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Hong Kong's IPO boom offers traders an important lesson about market hype",
+      "link": "https://investinglive.com/stocks/hong-kong-s-ipo-boom-offers-traders-an-important-lesson-about-market-hype/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nvidia stock is dancing around $150. What should investors make of it?",
+      "link": "https://investinglive.com/stocks/nvidia-stock-is-dancing-around-150-what-should-investors-make-of-it/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold futures outlook: Bulls regain momentum, but can $3,731 break?",
+      "link": "https://investinglive.com/commodities/gold-futures-outlook-bulls-regain-momentum-but-can-3-731-break/",
+      "date": "2026-11-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin analysis at the start of the week showing early signs of a possible bottom",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-analysis-at-the-start-of-the-week-showing-early-signs-of-a-possible-bottom/",
+      "date": "2026-11-30"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -151,76 +221,6 @@
       "source": "ForexLive",
       "title": "October US advance goods trade balance -149.5B vs -133.0B expected",
       "link": "https://investinglive.com/news/october-us-advance-goods-trade-balance-149-5b-vs-133-0b-expected/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Green Friday: US stock futures surge as the AI trade comes back to life",
-      "link": "https://investinglive.com/stocks/green-friday-us-stock-futures-surge-as-the-ai-trade-comes-back-to-life/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive European session wrap: Post-Thanksgiving optimism lifts stocks, gold",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-post-thanksgiving-optimism-lifts-stocks-gold/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Black Friday's Record Spending Trap: Why Good Economic News Isn't Always Good Market News",
-      "link": "https://investinglive.com/education/black-friday-s-record-spending-trap-why-good-economic-news-isn-t-always-good-market-news/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "S&P 500 rebounds as growth concerns ease and Nvidia lifts sentiment, but underlying macro headwinds remain unchanged",
-      "link": "https://investinglive.com/stocks/s-p-500-rebounds-as-growth-concerns-ease-and-nvidia-lifts-sentiment-but-underlying-macro-headwinds-remain-unchanged/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "How have interest rate expectations changed after this week's events?",
-      "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-10/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Connecting the dots: When does the AI selloff become a Fed problem?",
-      "link": "https://investinglive.com/education/connecting-the-dots-when-does-the-ai-selloff-become-a-fed-problem/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Solana remains mostly rangebound as the negative macro backdrop limits the recovery. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/solana-remains-mostly-rangebound-as-the-negative-macro-backdrop-limits-the-recovery-what-s-next/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Crude oil extends the rebound as growth concerns ease and US-Iran tensions provide support",
-      "link": "https://investinglive.com/commodities/crude-oil-extends-the-rebound-as-growth-concerns-ease-and-us-iran-tensions-provide-support/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Ethereum consolidates near yearly lows as bearish macro backdrop remains intact despite short-covering",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-consolidates-near-yearly-lows-as-bearish-macro-backdrop-remains-intact-despite-short-covering/",
-      "date": "2026-11-27"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Germany unemployment rises more than expected in November as labour market struggles persist",
-      "link": "https://investinglive.com/news/germany-unemployment-rises-more-than-expected-in-november-as-labour-market-struggles-persist/",
       "date": "2026-11-27"
     }
   ]
