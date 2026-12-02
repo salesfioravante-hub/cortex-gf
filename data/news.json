@@ -1,9 +1,44 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-02",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Bank of Japan Accounts (November 30)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "link": "",
+      "date": "2026-12-01"
+    },
     {
       "cur": "EUR",
       "source": "BCE",
@@ -12,24 +47,17 @@
       "date": "2026-12-01"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Bond Market Survey (November 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
       "date": "2026-12-01"
     },
     {
       "cur": "JPY",
       "source": "BoJ",
-      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "link": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+      "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "date": "2026-12-01"
     },
     {
@@ -54,20 +82,6 @@
       "date": "2026-11-30"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
-      "date": "2026-11-30"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Boris Vujčić: Interview with Kurier",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
-      "date": "2026-11-28"
-    },
-    {
       "cur": "GBP",
       "source": "BoE",
       "title": "Payments systems Memorandum of Understanding",
@@ -82,11 +96,11 @@
       "date": "2026-11-26"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Financial Policy Committee Record – November 2026",
-      "link": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-      "date": "2026-11-26"
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "link": "",
+      "date": "2026-11-25"
     },
     {
       "cur": "USD",
@@ -98,130 +112,116 @@
     {
       "cur": "USD",
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "",
-      "date": "2026-11-25"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
       "link": "",
       "date": "2026-11-24"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "link": "",
-      "date": "2026-11-20"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Eurozone November preliminary CPI +3.7% vs +3.9% y/y expected",
-      "link": "https://investinglive.com/news/eurozone-november-preliminary-cpi-3-7-vs-3-9-y-y-expected/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Ethereum's rebound lacks fundamental backing as macro headwinds persist. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-s-rebound-lacks-fundamental-backing-as-macro-headwinds-persist-what-s-next/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "RBA Governor Bullock sees significant growth slowdown as markets expect two rate cuts in 2027",
-      "link": "https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold remains rangebound near recent lows amid lack of catalysts as traders await US data and Fed decision",
-      "link": "https://investinglive.com/commodities/gold-remains-rangebound-near-recent-lows-amid-lack-of-catalysts-as-traders-await-us-data-and-fed-decision/",
-      "date": "2026-12-01"
+      "title": "Switzerland November CPI +1.4% vs +1.4% y/y expected",
+      "link": "https://investinglive.com/news/switzerland-november-cpi-1-4-vs-1-4-y-y-expected/",
+      "date": "2026-12-02"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
       "title": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-97/",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-98/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Trading Sphere Spreads Christmas Cheer with Santa's Bag Promotion",
+      "link": "https://investinglive.com/education/trading-sphere-spreads-christmas-cheer-with-santa-s-bag-promotion/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX option expiries for 2 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-2-december-10am-new-york-cut/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Asia-Pacific session wrap: Rising yields put Wall Street's recovery to the test",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-rising-yields-put-wall-street-s-recovery-to-the-test/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan may be ready to turn the page on deflation, government adviser suggests",
+      "link": "https://investinglive.com/news/japan-may-be-ready-to-turn-the-page-on-deflation-government-adviser-suggests/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Stock earnings pick of the week: Salesforce faces the AI money-making test",
+      "link": "https://investinglive.com/stocks/stock-earnings-pick-of-the-week-salesforce-faces-the-ai-money-making-test/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Connecting the dots: Could a stronger dollar end up doing the Fed's work for it?",
+      "link": "https://investinglive.com/education/connecting-the-dots-could-a-stronger-dollar-end-up-doing-the-fed-s-work-for-it/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold chart of the day: The rebound starts to unravel as sellers eye $3,500 again",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-the-rebound-starts-to-unravel-as-sellers-eye-3-500-again/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC sets yuan fixing at 6.7079 today but Beijing's message remains the same",
+      "link": "https://investinglive.com/news/pboc-sets-yuan-fixing-at-6-7079-today-but-beijing-s-message-remains-the-same/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan is ready to take decisive action on forex if needed, finance minister says",
+      "link": "https://investinglive.com/forex/japan-is-ready-to-take-decisive-action-on-forex-if-needed-finance-minister-says/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Australia Q3 GDP disappoints as growth becomes increasingly uneven",
+      "link": "https://investinglive.com/news/australia-q3-gdp-disappoints-as-growth-becomes-increasingly-uneven/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Asia stock market open: Nikkei, Kospi surge as Wall Street recovery gathers steam",
+      "link": "https://investinglive.com/stocks/asia-stock-market-open-nikkei-kospi-surge-as-wall-street-recovery-gathers-steam/",
+      "date": "2026-12-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Warren Buffett dead at 96. His final prediction will be tested tomorrow",
+      "link": "https://investinglive.com/stocks/warren-buffett-dead-at-96-his-final-prediction-will-be-tested-tomorrow/",
       "date": "2026-12-01"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin analysis: Sellers are losing ground. Is a bottom forming?",
-      "link": "https://investinglive.com/commodities/bitcoin-analysis-sellers-are-losing-ground-is-a-bottom-forming/",
+      "title": "Intervention risks gather for USD/JPY as dollar bulls tempt fate again",
+      "link": "https://investinglive.com/forex/intervention-risks-gather-for-usd-jpy-as-dollar-bulls-tempt-fate-again/",
       "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX option expiries for 1 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-1-december-10am-new-york-cut/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Asia-Pacific session wrap: Stocks find a spring in their step to start December",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-stocks-find-a-spring-in-their-step-to-start-december/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Asian stocks find their feet as Wall Street optimism builds to start December",
-      "link": "https://investinglive.com/stocks/asian-stocks-find-their-feet-as-wall-street-optimism-builds-to-start-december/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Stocks chart of the day: S&P 500 rebound runs into a familiar wall as buyers face their next big test",
-      "link": "https://investinglive.com/technical-analysis/stocks-chart-of-the-day-s-p-500-rebound-runs-into-a-familiar-wall-as-buyers-face-their-next-big-test/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "The yuan's quiet march higher continues as PBOC sets strongest fixing since July 2022",
-      "link": "https://investinglive.com/forex/the-yuan-s-quiet-march-higher-continues-as-pboc-sets-strongest-fixing-since-july-2022/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Japan manufacturing activity picks up in November as export orders surge",
-      "link": "https://investinglive.com/news/japan-manufacturing-activity-picks-up-in-november-as-export-orders-surge/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Asia stock market open: Wall Street's tech rally fails to inspire much cheer for now",
-      "link": "https://investinglive.com/stocks/asia-stock-market-open-wall-street-s-tech-rally-fails-to-inspire-much-cheer-for-now/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: Buyers are struggling to turn a bounce into a comeback",
-      "link": "https://investinglive.com/technical-analysis/gold-chart-of-the-day-buyers-are-struggling-to-turn-a-bounce-into-a-comeback/",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Japan unemployment holds at 2.4%, giving the BOJ little reason to back down",
-      "link": "https://investinglive.com/news/japan-unemployment-holds-at-2-4-giving-the-boj-little-reason-to-back-down/",
-      "date": "2026-11-30"
     }
   ]
 }

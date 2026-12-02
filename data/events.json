@@ -1,24 +1,24 @@
 {
-  "asof": "2026-12-01",
+  "asof": "2026-12-02",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 6 releases (EUA) — 2026-12-01 Job Openings and Labor Turnover Survey; 2026-12-02 Gross Domestic Product by County; 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index",
+    "FRED: 6 releases (EUA) — 2026-12-02 Gross Domestic Product by County; 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 8 eventos"
+    "ForexFactory: 7 eventos"
   ],
   "byCurrency": {
     "USD": {
-      "date": "2026-12-01",
-      "title": "Job Openings and Labor Turnover Survey",
+      "date": "2026-12-02",
+      "title": "Gross Domestic Product by County",
       "forecast": ""
     },
     "AUD": {
-      "date": "2026-12-01",
-      "title": "RBA Gov Bullock Speaks",
-      "forecast": ""
+      "date": "2026-12-02",
+      "title": "GDP q/q",
+      "forecast": "0.5%"
     },
     "CHF": {
       "date": "2026-12-02",
