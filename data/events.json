@@ -1,29 +1,19 @@
 {
-  "asof": "2026-12-02",
+  "asof": "2026-12-03",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 6 releases (EUA) — 2026-12-02 Gross Domestic Product by County; 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities",
+    "FRED: 5 releases (EUA) — 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities; 2026-12-15 Producer Price Index",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 7 eventos"
+    "ForexFactory: 5 eventos"
   ],
   "byCurrency": {
     "USD": {
-      "date": "2026-12-02",
-      "title": "Gross Domestic Product by County",
+      "date": "2026-12-04",
+      "title": "Employment Situation",
       "forecast": ""
-    },
-    "AUD": {
-      "date": "2026-12-02",
-      "title": "GDP q/q",
-      "forecast": "0.5%"
-    },
-    "CHF": {
-      "date": "2026-12-02",
-      "title": "CPI m/m",
-      "forecast": "-0.2%"
     },
     "CAD": {
       "date": "2026-12-04",
