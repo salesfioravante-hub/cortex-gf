@@ -5,6 +5,27 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+      "date": "2026-12-04"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
@@ -23,20 +44,6 @@
       "source": "BCE",
       "title": "Philip R. Lane: Interview with Die Zeit",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "date": "2026-12-02"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "date": "2026-12-02"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "ECB publishes new digital euro progress report",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "date": "2026-12-02"
     },
     {
@@ -89,13 +96,6 @@
       "date": "2026-11-26"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-      "date": "2026-11-26"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -121,107 +121,107 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nocera Moves Into Japan’s AI Data Center Market With 142 MW of Power Receiving Capacity Across Two Sites and a Proposed 25% Preferred Annual Return",
-      "link": "https://investinglive.com/education/nocera-moves-into-japan-s-ai-data-center-market-with-142-mw-of-power-receiving-capacity-across-two-sites-and-a-proposed-25-preferred-annual-return/",
+      "title": "The Nasdaq Composite and Nasdaq 100 are pushing lower into support. What levels are key and why?",
+      "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-pushing-lower-into-support-what-levels-are-key-and-why/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX option expiries for 4 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-4-december-10am-new-york-cut/",
+      "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+      "link": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-Pacific session wrap: Dip buyers lose their grip ahead of US non-farm payrolls",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-session-wrap-dip-buyers-lose-their-grip-ahead-of-us-non-farm-payrolls/",
+      "title": "Bitcoin continues to find support near the $50K level.  What does that mean for you as a trader?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-continues-to-find-support-near-the-50k-level-what-does-that-mean-for-you-as-a-trader/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold chart of the day: Buyers lose some shine ahead of the US jobs report",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-lose-some-shine-ahead-of-the-us-jobs-report/",
+      "title": "Nvidia shares tumble on a report they will delay 10-Q filing",
+      "link": "https://investinglive.com/stocks/nvidia-shares-tumble-on-a-report-they-will-delay-10-q-filing/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "OpenAI revenue concerns add to the jitters in Asia trading",
-      "link": "https://investinglive.com/stocks/openai-revenue-concerns-add-to-the-jitters-in-asia-trading/",
+      "title": "The emperor is wearing no clothes",
+      "link": "https://investinglive.com/central-banks/the-emperor-is-wearing-no-clothes/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Stocks and gold stumble as markets grow restless ahead of US jobs report",
-      "link": "https://investinglive.com/news/stocks-and-gold-stumble-as-markets-grow-restless-ahead-of-us-jobs-report/",
+      "title": "Canada Employment change for November 23.9K vs 20K estimate",
+      "link": "https://investinglive.com/news/canada-employment-change-for-november-23-9k-vs-20k-estimate/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "December seasonals: A lump of coal for the dollar and a Santa rally for the Nikkei?",
-      "link": "https://investinglive.com/education/december-seasonals-a-lump-of-coal-for-the-dollar-and-a-santa-rally-for-the-nikkei/",
+      "title": "US November non-farm payrolls -6K vs +90K expected",
+      "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets yuan fixing at 6.7050 but the line in the sand remains",
-      "link": "https://investinglive.com/forex/pboc-sets-yuan-fixing-at-6-7050-but-the-line-in-the-sand-remains/",
+      "title": "Morning Kickstart: It's Jobs Friday.  Nvidia/stocks slide after Huang’s Senate hearing",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Asia stock market open: Stocks push higher but US jobs report looms large",
-      "link": "https://investinglive.com/stocks/asia-stock-market-open-stocks-push-higher-but-us-jobs-report-looms-large/",
+      "title": "Locked and loaded for the November edition of non-farm payrolls",
+      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Will the US dollar have much to smile about in 2027?",
-      "link": "https://investinglive.com/forex/will-the-us-dollar-have-much-to-smile-about-in-2027/",
+      "title": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
       "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "There's only one game in town for markets today",
-      "link": "https://investinglive.com/news/there-s-only-one-game-in-town-for-markets-today/",
-      "date": "2026-12-03"
+      "title": "What is the distribution of forecasts for the US NFP?",
+      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
+      "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Americas FX news wrap 3 Dec: Bitcoin breaks November low as U.S. stocks rebound",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-3-dec-bitcoin-breaks-november-low-as-u-s-stocks-rebound/",
-      "date": "2026-12-03"
+      "title": "Zcash emerges as safe haven in the crypto space after major quantum-resistant upgrade",
+      "link": "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
+      "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq leads mixed US stock close as Nvidia slips",
-      "link": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/",
-      "date": "2026-12-03"
+      "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited",
+      "link": "https://investinglive.com/commodities/crude-oil-extends-decline-on-minor-de-escalation-signals-but-persistent-risks-could-keep-downside-limited/",
+      "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Trump says he spoke with Fed Chair Warsh, renews criticism over inflation “yips”",
-      "link": "https://investinglive.com/news/trump-says-he-spoke-with-fed-chair-warsh-renews-criticism-over-inflation-yips/",
-      "date": "2026-12-03"
+      "title": "Bitcoin selloff deepens as quantum scare adds to an already negative macro backdrop. What's next?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/",
+      "date": "2026-12-04"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USDCAD Technicals: The USDCAD rebounds, but buyers still have work to do",
-      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-rebounds-but-buyers-still-have-work-to-do/",
-      "date": "2026-12-03"
+      "title": "How to use Bookmap: 3 essential steps to get started",
+      "link": "https://investinglive.com/education/how-to-use-bookmap-3-essential-steps-to-get-started/",
+      "date": "2026-12-04"
     }
   ]
 }
