@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "link": "",
+      "date": "2026-12-04"
+    },
+    {
       "cur": "EUR",
       "source": "BCE",
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
@@ -98,13 +105,6 @@
     {
       "cur": "USD",
       "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "",
-      "date": "2026-11-25"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "link": "",
       "date": "2026-11-25"
@@ -112,12 +112,68 @@
     {
       "cur": "USD",
       "source": "Fed",
-      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "link": "",
-      "date": "2026-11-24"
+      "date": "2026-11-25"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Americas market news wrap: Non-farm payrolls miss estimates",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China said to have hacked several US agencies - report",
+      "link": "https://investinglive.com/stocks/china-said-to-have-hacked-several-us-agencies-report/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin cracks $50,000 and then promptly breaks the August 2024 low. What's next",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-cracks-50-000-and-then-promptly-breaks-the-august-2024-low/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "S&P 500 down 1.5% but more stocks are up than down",
+      "link": "https://investinglive.com/stocks/s-p-500-down-1-5-but-more-stocks-are-up-than-down/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold and silver technicals: The price of the two precious metals found buyers at similar technical levels. What next?",
+      "link": "https://investinglive.com/commodities/gold-and-silver-technicals-the-price-of-the-two-precious-metals-found-buyers-at-similar-technical-levels-what-next/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks close mixed, but all five major indices gain for the week",
+      "link": "https://investinglive.com/stocks/european-stocks-close-mixed-but-all-five-major-indices-gain-for-the-week/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The USD moves lower after the weaker jobs report but not down enough to hurt the greenbacks bullish bias",
+      "link": "https://investinglive.com/technical-analysis/the-usd-moves-lower-after-the-weaker-jobs-report-but-down-enough-to-hurt-the-greenbacks-bullish-bias/",
+      "date": "2026-12-04"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold erases at $100 decline and turns positive after non-farm payrolls",
+      "link": "https://investinglive.com/commodities/gold-erases-at-100-decline-and-turns-positive-after-non-farm-payrolls/",
+      "date": "2026-12-04"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -165,62 +221,6 @@
       "source": "ForexLive",
       "title": "US November non-farm payrolls -6K vs +90K expected",
       "link": "https://investinglive.com/news/us-november-non-farm-payrolls-k-vs-90k-expected/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Morning Kickstart: It's Jobs Friday.  Nvidia/stocks slide after Huang’s Senate hearing",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-jobs-friday-nvidia-stocks-slide-after-huang-s-senate-hearing/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Locked and loaded for the November edition of non-farm payrolls",
-      "link": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive European news wrap: Markets consolidate ahead of the US NFP report",
-      "link": "https://investinglive.com/news/investinglive-european-news-wrap-markets-consolidate-ahead-of-the-us-nfp-report-0/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "What is the distribution of forecasts for the US NFP?",
-      "link": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Zcash emerges as safe haven in the crypto space after major quantum-resistant upgrade",
-      "link": "https://investinglive.com/cryptocurrency/zcash-emerges-as-safe-haven-in-the-crypto-space-after-major-quantum-resistant-upgrade/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Crude oil extends decline on minor de-escalation signals, but persistent risks could keep downside limited",
-      "link": "https://investinglive.com/commodities/crude-oil-extends-decline-on-minor-de-escalation-signals-but-persistent-risks-could-keep-downside-limited/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Bitcoin selloff deepens as quantum scare adds to an already negative macro backdrop. What's next?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-selloff-deepens-as-quantum-scare-adds-to-an-already-negative-macro-backdrop-what-s-next/",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "How to use Bookmap: 3 essential steps to get started",
-      "link": "https://investinglive.com/education/how-to-use-bookmap-3-essential-steps-to-get-started/",
       "date": "2026-12-04"
     }
   ]
