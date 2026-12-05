@@ -1,24 +1,19 @@
 {
-  "asof": "2026-12-04",
+  "asof": "2026-12-05",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 5 releases (EUA) — 2026-12-04 Employment Situation; 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities; 2026-12-15 Producer Price Index",
+    "FRED: 4 releases (EUA) — 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities; 2026-12-15 Producer Price Index; 2026-12-16 Advance Monthly Sales for Retail and Food Services",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 5 eventos"
+    "ForexFactory: 0 eventos"
   ],
   "byCurrency": {
     "USD": {
-      "date": "2026-12-04",
-      "title": "Employment Situation",
+      "date": "2026-12-10",
+      "title": "Consumer Price Index",
       "forecast": ""
-    },
-    "CAD": {
-      "date": "2026-12-04",
-      "title": "Employment Change",
-      "forecast": "19.2K"
     }
   }
 }
