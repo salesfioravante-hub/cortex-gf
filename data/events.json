@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-05",
+  "asof": "2026-12-06",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
@@ -7,13 +7,43 @@
     "FRED: 4 releases (EUA) — 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities; 2026-12-15 Producer Price Index; 2026-12-16 Advance Monthly Sales for Retail and Food Services",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 0 eventos"
+    "ForexFactory: 23 eventos"
   ],
   "byCurrency": {
     "USD": {
-      "date": "2026-12-10",
-      "title": "Consumer Price Index",
+      "date": "2026-12-09",
+      "title": "Federal Funds Rate",
+      "forecast": "4.25%"
+    },
+    "EUR": {
+      "date": "2026-12-07",
+      "title": "ECB President-Designate Hernandez de Cos Speaks",
       "forecast": ""
+    },
+    "AUD": {
+      "date": "2026-12-08",
+      "title": "Cash Rate",
+      "forecast": "4.85%"
+    },
+    "NZD": {
+      "date": "2026-12-09",
+      "title": "Official Cash Rate",
+      "forecast": "3.00%"
+    },
+    "CAD": {
+      "date": "2026-12-09",
+      "title": "BOC Rate Statement",
+      "forecast": ""
+    },
+    "CHF": {
+      "date": "2026-12-10",
+      "title": "SNB Monetary Policy Assessment",
+      "forecast": ""
+    },
+    "GBP": {
+      "date": "2026-12-11",
+      "title": "GDP m/m",
+      "forecast": "0.1%"
     }
   }
 }
