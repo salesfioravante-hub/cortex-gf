@@ -1,12 +1,12 @@
 {
-  "asof": "2026-12-03",
+  "asof": "2026-12-04",
   "source": "FRED (Federal Reserve Bank of St. Louis)",
   "status": "ok",
   "series_ok": "7/7",
   "regime": {
     "dxy": "up",
     "us10y": "up",
-    "vix": "normal",
+    "vix": "elevated",
     "growth": "up",
     "infl": "up"
   },
@@ -19,9 +19,9 @@
     }
   },
   "values": {
-    "vix": 18.46,
-    "dxy": 123.9881,
-    "us10y": 5.08,
-    "realyield": 2.95
+    "vix": 21.67,
+    "dxy": 124.5892,
+    "us10y": 5.01,
+    "realyield": 2.9
   }
 }

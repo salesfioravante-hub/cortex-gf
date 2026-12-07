@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "date": "2026-12-07"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
@@ -96,13 +103,6 @@
       "date": "2026-11-30"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Payments systems Memorandum of Understanding",
-      "link": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
-      "date": "2026-11-26"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Germany October industrial orders -3.1% vs +1.0% m/m expected",
-      "link": "https://investinglive.com/news/germany-october-industrial-orders-3-1-vs-1-0-m-m-expected/",
+      "title": "AUDUSD is running out of room. Wait for the break.",
+      "link": "https://investinglive.com/technical-analysis/audusd-is-running-out-of-room-wait-for-the-break/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "UK November Lloyds house price index +0.2% vs -0.6% m/m prior",
-      "link": "https://investinglive.com/news/uk-november-lloyds-house-price-index-0-2-vs-0-6-m-m-prior/",
+      "title": "Crude oil future settle near session lows.  Earlier highs saw sellers leaning at resistance.",
+      "link": "https://investinglive.com/commodities/crude-oil-future-settle-near-session-lows-earlier-highs-saw-sellers-leaning-at-resistance/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX option expiries for 7 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-7-december-10am-new-york-cut/",
+      "title": "How to pass a prop trading challenge: 15 lessons from a real $50,000 account",
+      "link": "https://investinglive.com/education/how-to-pass-a-prop-trading-challenge-15-lessons-from-a-real-50-000-account/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Crypto chart of the day: Bitcoin bounces but the damage is far from undone",
-      "link": "https://investinglive.com/cryptocurrency/crypto-chart-of-the-day-bitcoin-bounces-but-the-damage-is-far-from-undone/",
+      "title": "US finds strong demand in three-year Treasury note sale",
+      "link": "https://investinglive.com/forex/us-finds-strong-demand-in-three-year-treasury-note-sale/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "The central bank bonanza returns to town this week",
-      "link": "https://investinglive.com/central-banks/the-central-bank-bonanza-returns-to-town-this-week/",
+      "title": "US stocks trade near session lows as Nasdaq leads the selloff on a wall of worry",
+      "link": "https://investinglive.com/stocks/us-stocks-trade-near-session-lows-as-nasdaq-leads-the-selloff/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Asia pares AI-led losses",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-pares-ai-led-losses/",
+      "title": "ECB’s Brunnermeier says inflation must return to 2% in a timely manner",
+      "link": "https://investinglive.com/central-banks/ecb-s-brunnermeier-says-inflation-must-return-to-2-in-a-timely-manner/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready",
-      "link": "https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/",
+      "title": "USDCAD is bouncing back from Friday's jobs decline",
+      "link": "https://investinglive.com/technical-analysis/usdcad-is-bouncing-back-from-friday-s-jobs-decline/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Iran hits the Gulf's oil workaround as tankers are struck at Fujairah transfer hub",
-      "link": "https://investinglive.com/commodities/iran-hits-the-gulf-s-oil-workaround-as-tankers-are-struck-at-fujairah-transfer-hub/",
+      "title": "The bond king is buying gold and UBS sees a return to $5,000",
+      "link": "https://investinglive.com/commodities/the-bond-king-is-buying-gold-and-ubs-sees-a-return-to-5-000/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBA to hold at 4.85%, RBNZ to hike to 3%: UOB previews a trans-Tasman policy split",
-      "link": "https://investinglive.com/central-banks/rba-to-hold-at-4-85-rbnz-to-hike-to-3-uob-previews-a-trans-tasman-policy-split/",
+      "title": "Broader stock indices continue their run lower.  What is needed to give the buyers some control back?",
+      "link": "https://investinglive.com/stocks/broader-stock-indices-continue-their-run-lower-what-is-needed-to-give-the-buyers-some-control-back/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Markets price a December BoE hike, economists don't: can Bailey settle it?",
-      "link": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
+      "title": "NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
+      "link": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Stocks: India's 10-minute closing auction starts today: what traders should watch",
-      "link": "https://investinglive.com/stock-market-update/stocks-india-s-10-minute-closing-auction-starts-today-what-traders-should-watch/",
+      "title": "Bitcoin falls falls toward $40K over the weekend but bounces higher. What next for traders?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-falls-toward-40k-over-the-weekend-but-bounces-higher-what-next-for-traders/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "LG Energy Solution halts global battery production after cyberattack, shares fall 5.5%",
-      "link": "https://investinglive.com/stocks/lg-energy-solution-halts-global-battery-production-after-cyberattack-shares-fall-5-5/",
+      "title": "The era of \"move fast and break things\" is coming to an end. So are the valuations that came with no regulation",
+      "link": "https://investinglive.com/stocks/move-fast-and-break-things-is-coming-to-an-end/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Wallet tied to Coinbase user thefts buys $23.5M of ether after slide to 2026 lows",
-      "link": "https://investinglive.com/cryptocurrency/wallet-tied-to-coinbase-user-thefts-buys-23-5m-of-ether-after-slide-to-2026-lows/",
+      "title": "Tesla rout adds to Nasdaq pain as SpaceX calls off merger talks",
+      "link": "https://investinglive.com/stocks/tesla-rout-adds-to-nasdaq-pain-as-spacex-calls-off-merger-talks/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Asian stocks slide as Friday's AI rout and surprise US jobs drop spill over, Taiwan down 4%",
-      "link": "https://investinglive.com/stock-market-update/asian-stocks-slide-as-friday-s-ai-rout-and-surprise-us-jobs-drop-spill-over-taiwan-down-4/",
+      "title": "Morning Kickstart | “It’s a different time…” Trump wants a rate cut, Anthropic wants AI to slow down",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-it-s-a-different-time-trump-wants-a-rate-cut-anthropic-wants-ai-to-slow-down/",
       "date": "2026-12-07"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7073 (vs. estimate at 6.6663)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7073-vs-estimate-at-6-6663/",
+      "title": "Tesla and SpaceX call off merger talks after valuation standoff; TSLA down 8% in pre-market",
+      "link": "https://investinglive.com/stocks/tesla-and-spacex-call-off-merger-talks-after-valuation-standoff-tsla-down-8-in-pre-market/",
       "date": "2026-12-07"
     }
   ]
