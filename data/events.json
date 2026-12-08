@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-07",
+  "asof": "2026-12-08",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
@@ -7,18 +7,13 @@
     "FRED: 4 releases (EUA) — 2026-12-10 Consumer Price Index; 2026-12-10 Consumer Price Index Excluding Energy Commodities; 2026-12-15 Producer Price Index; 2026-12-16 Advance Monthly Sales for Retail and Food Services",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 23 eventos"
+    "ForexFactory: 22 eventos"
   ],
   "byCurrency": {
     "USD": {
       "date": "2026-12-09",
       "title": "Federal Funds Rate",
       "forecast": "4.25%"
-    },
-    "EUR": {
-      "date": "2026-12-07",
-      "title": "ECB President-Designate Hernandez de Cos Speaks",
-      "forecast": ""
     },
     "AUD": {
       "date": "2026-12-08",
