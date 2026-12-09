@@ -5,6 +5,27 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve issues FOMC statement",
+      "link": "",
+      "date": "2026-12-09"
+    },
+    {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "",
+      "date": "2026-12-09"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "date": "2026-12-09"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Trends in the Money Market in Japan",
@@ -31,13 +52,6 @@
       "title": "Warning against Scams Using the Bank of Japan's Name",
       "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "date": "2026-12-08"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "date": "2026-12-07"
     },
     {
       "cur": "JPY",
@@ -68,159 +82,117 @@
       "date": "2026-12-04"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-      "date": "2026-12-04"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "date": "2026-12-02"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "link": "",
       "date": "2026-12-01"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-      "date": "2026-12-01"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Bank of England statement: Bank Sepah International Plc",
-      "link": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
-      "date": "2026-11-30"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "link": "",
-      "date": "2026-11-25"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "link": "",
-      "date": "2026-11-25"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US futures stumble as traders brace for a high-stakes Wednesday",
-      "link": "https://investinglive.com/stocks/us-futures-stumble-as-traders-brace-for-a-high-stakes-wednesday/",
+      "title": "USD Technicals: The USD is higher vs all the major currencies. What has the moves done for the technicals",
+      "link": "https://investinglive.com/technical-analysis/usd-technicals-the-usd-is-higher-vs-all-the-major-currencies-what-has-the-moves-done-for-the-technicals/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: A calibrated RBNZ hike",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-a-calibrated-rbnz-hike/",
+      "title": "Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+      "link": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "3 reasons Goldman Sachs Asset Management still backs gold despite high real yields",
-      "link": "https://investinglive.com/commodities/3-reasons-goldman-sachs-asset-management-still-backs-gold-despite-high-real-yields/",
+      "title": "FOMC dot plot and economic projections for December 2026",
+      "link": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "3 banks, one range: Citi joins JPMorgan, Morgan Stanley with a 2027 Kospi target of 7,500",
-      "link": "https://investinglive.com/stock-market-update/3-banks-one-range-citi-joins-jpmorgan-morgan-stanley-with-a-2027-kospi-target-of-7-500/",
+      "title": "The full statement from the December 2026 Fed Decision.",
+      "link": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-fed-decision/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-      "link": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+      "title": "Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+      "link": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBNZ's Conway calls hike 'calibrated', not a strong cycle; Silk rules out NZ$ intervention",
-      "link": "https://investinglive.com/central-banks/rbnz-s-conway-calls-hike-calibrated-not-a-strong-cycle-silk-rules-out-nz-intervention/",
+      "title": "Final thoughts before the FOMC decision at 2 pm ET",
+      "link": "https://investinglive.com/central-banks/final-thoughts-before-the-fomc-decision-at-2-pm-et/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold jewellery prices fall for the first time since 2022 as China's CPI settles at 0.6%",
-      "link": "https://investinglive.com/news/gold-jewellery-prices-fall-for-the-first-time-since-2022-as-china-s-cpi-settles-at-0-6/",
+      "title": "For reference: The FOMC statement from October 28, 2026",
+      "link": "https://investinglive.com/central-banks/for-reference-the-fomc-statement-from-october-28-2026/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBNZ's Silk says higher rate track is a projection, not a promise, as NZD gives back gains",
-      "link": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
+      "title": "AUDUSD buyers and sellers are running out of room to fight",
+      "link": "https://investinglive.com/technical-analysis/audusd-buyers-and-sellers-are-running-out-of-room-to-fight/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US SEC charges 26 people and 8 firms in cross-border fraud sweep, targets US gatekeepers too",
-      "link": "https://investinglive.com/stock-market-update/us-sec-charges-26-people-and-8-firms-in-cross-border-fraud-sweep-targets-us-gatekeepers-too/",
+      "title": "Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
+      "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Japan steps up yen warnings with USD/JPY near 161, inside the 2024 intervention zone",
-      "link": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/",
+      "title": "Prop trading: Gold pulls back to its 100-bar MA. Can buyers hold the line?",
+      "link": "https://investinglive.com/education/prop-trading-gold-pulls-back-to-its-100-bar-ma-can-buyers-hold-the-line/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "China November CPI 0.6% y/y (expected 0.6%, prior 0.7%)",
-      "link": "https://investinglive.com/news/china-november-cpi-0-6-y-y-expected-0-6-prior-0-7/",
+      "title": "Prop trading dashboard explained: What every trader should know before placing their first trade",
+      "link": "https://investinglive.com/education/prop-trading-dashboard-explained-what-every-trader-should-know-before-placing-their-first-trade/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.6698)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-6698/",
+      "title": "USDCHF hits its highest level since April 2025. Can buyers hold the breakout/stay above 100 hour MA?",
+      "link": "https://investinglive.com/technical-analysis/usdchf-hits-its-highest-level-since-april-2025-can-buyers-hold-the-breakout-stay-above-100-hour-ma/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "NZD: RBNZ raises its cash rate target by 25bp to 3%, as expected",
-      "link": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+      "title": "BOC's Macklem: We are in neutral and neutral is a good place to be",
+      "link": "https://investinglive.com/central-banks/boc-s-macklem-we-are-in-neutral-and-neutral-is-a-good-place-to-be/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "API shows 3 bigger-than-expected US oil builds, but Gulf attacks keep crude supported",
-      "link": "https://investinglive.com/commodities/api-shows-3-bigger-than-expected-us-oil-builds-but-gulf-attacks-keep-crude-supported/",
+      "title": "EIA weekly US crude oil inventories +2361K vs +1313K expected",
+      "link": "https://investinglive.com/commodities/eia-weekly-us-crude-oil-inventories-2361k-vs-1313k-expected/",
       "date": "2026-12-09"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6698 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6698-reuters-estimate/",
+      "title": "EUR/USD rallies ahead of the Fed decision. Is it too late for prop traders to buy?",
+      "link": "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
       "date": "2026-12-09"
     }
   ]

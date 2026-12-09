@@ -12,10 +12,6 @@
       "pts": -1,
       "index": 28
     },
-    "AUDUSD": {
-      "pts": -1,
-      "index": 6
-    },
     "NZDUSD": {
       "pts": -1,
       "index": 7
@@ -32,17 +28,9 @@
       "pts": 0,
       "index": 74
     },
-    "AUDJPY": {
-      "pts": -1,
-      "index": 6
-    },
     "NZDJPY": {
       "pts": -1,
       "index": 7
-    },
-    "AUDCAD": {
-      "pts": 0,
-      "index": 6
     },
     "EURCHF": {
       "pts": -1,
