@@ -1,9 +1,37 @@
 {
-  "asof": "2026-12-09",
+  "asof": "2026-12-10",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Frank Elderson: Interview with Milano Finanza",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "date": "2026-12-10"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Basic Figures on Fails (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "date": "2026-12-10"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "date": "2026-12-10"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "date": "2026-12-10"
+    },
     {
       "cur": "USD",
       "source": "Fed",
@@ -26,10 +54,17 @@
       "date": "2026-12-09"
     },
     {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "First meeting of the Systemic Resilience Council",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+      "date": "2026-12-09"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
-      "title": "Trends in the Money Market in Japan",
-      "link": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "title": "Corporate Goods Price Index (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "date": "2026-12-09"
     },
     {
@@ -40,24 +75,10 @@
       "date": "2026-12-08"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Money Stock (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
-      "date": "2026-12-08"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Warning against Scams Using the Bank of Japan's Name",
-      "link": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
-      "date": "2026-12-08"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
       "date": "2026-12-07"
     },
     {
@@ -75,10 +96,10 @@
       "date": "2026-12-04"
     },
     {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
       "date": "2026-12-04"
     },
     {
@@ -87,113 +108,120 @@
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
       "link": "",
       "date": "2026-12-01"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
+      "date": "2026-12-01"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USD Technicals: The USD is higher vs all the major currencies. What has the moves done for the technicals",
-      "link": "https://investinglive.com/technical-analysis/usd-technicals-the-usd-is-higher-vs-all-the-major-currencies-what-has-the-moves-done-for-the-technicals/",
-      "date": "2026-12-09"
+      "title": "SNB leaves policy rate unchanged at 0% in December meeting, as widely expected",
+      "link": "https://investinglive.com/central-banks/snb-leaves-policy-rate-unchanged-at-0-in-december-meeting-as-widely-expected/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
-      "link": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
-      "date": "2026-12-09"
+      "title": "European stock market open: Tech jitters keep investors on edge after the Fed",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-tech-jitters-keep-investors-on-edge-after-the-fed/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FOMC dot plot and economic projections for December 2026",
-      "link": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
-      "date": "2026-12-09"
+      "title": "Gold whipsaws despite a relatively hawkish Fed decision as focus shifts to US CPI data. What's next?",
+      "link": "https://investinglive.com/commodities/gold-whipsaws-despite-a-relatively-hawkish-fed-decision-as-focus-shifts-to-us-cpi-data-what-s-next/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "The full statement from the December 2026 Fed Decision.",
-      "link": "https://investinglive.com/central-banks/the-full-statement-from-the-december-2026-fed-decision/",
-      "date": "2026-12-09"
+      "title": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-104/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
-      "link": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
-      "date": "2026-12-09"
+      "title": "Germany inflation eases further in November but core prices prove sticky",
+      "link": "https://investinglive.com/news/germany-inflation-eases-further-in-november-but-core-prices-prove-sticky/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Final thoughts before the FOMC decision at 2 pm ET",
-      "link": "https://investinglive.com/central-banks/final-thoughts-before-the-fomc-decision-at-2-pm-et/",
-      "date": "2026-12-09"
+      "title": "Getting Started With PrimeXBT: A 50% Deposit Bonus, VIP Benefits and More",
+      "link": "https://investinglive.com/education/getting-started-with-primexbt-a-50-deposit-bonus-vip-benefits-and-more/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "For reference: The FOMC statement from October 28, 2026",
-      "link": "https://investinglive.com/central-banks/for-reference-the-fomc-statement-from-october-28-2026/",
-      "date": "2026-12-09"
+      "title": "SNB to round off the central bank bonanza as markets struggle to find their footing",
+      "link": "https://investinglive.com/news/snb-to-round-off-the-central-bank-bonanza-as-markets-struggle-to-find-their-footing/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AUDUSD buyers and sellers are running out of room to fight",
-      "link": "https://investinglive.com/technical-analysis/audusd-buyers-and-sellers-are-running-out-of-room-to-fight/",
-      "date": "2026-12-09"
+      "title": "FX option expiries for 10 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-10-december-10am-new-york-cut/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
-      "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
-      "date": "2026-12-09"
+      "title": "Market playbook: How overtrading can ruin your prop trading challenge",
+      "link": "https://investinglive.com/education/market-playbook-how-overtrading-can-ruin-your-prop-trading-challenge/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Prop trading: Gold pulls back to its 100-bar MA. Can buyers hold the line?",
-      "link": "https://investinglive.com/education/prop-trading-gold-pulls-back-to-its-100-bar-ma-can-buyers-hold-the-line/",
-      "date": "2026-12-09"
+      "title": "investingLive Asia-Pacific market news: AI funding strains build",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-ai-funding-strains-build/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Prop trading dashboard explained: What every trader should know before placing their first trade",
-      "link": "https://investinglive.com/education/prop-trading-dashboard-explained-what-every-trader-should-know-before-placing-their-first-trade/",
-      "date": "2026-12-09"
+      "title": "Two more, then done: UOB lifts its Fed call to hikes in January and March 2027",
+      "link": "https://investinglive.com/central-banks/two-more-then-done-uob-lifts-its-fed-call-to-hikes-in-january-and-march-2027/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USDCHF hits its highest level since April 2025. Can buyers hold the breakout/stay above 100 hour MA?",
-      "link": "https://investinglive.com/technical-analysis/usdchf-hits-its-highest-level-since-april-2025-can-buyers-hold-the-breakout-stay-above-100-hour-ma/",
-      "date": "2026-12-09"
+      "title": "Nscale pauses Monarch build, drops $1.65bn Anyscale deal as AI cash crunch bites",
+      "link": "https://investinglive.com/stock-market-update/nscale-pauses-monarch-build-drops-1-65bn-anyscale-deal-as-ai-cash-crunch-bites/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "BOC's Macklem: We are in neutral and neutral is a good place to be",
-      "link": "https://investinglive.com/central-banks/boc-s-macklem-we-are-in-neutral-and-neutral-is-a-good-place-to-be/",
-      "date": "2026-12-09"
+      "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades",
+      "link": "https://investinglive.com/stock-market-update/south-korea-readies-its-stock-market-backstop-as-the-kospi-s-post-fed-rally-fades/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "EIA weekly US crude oil inventories +2361K vs +1313K expected",
-      "link": "https://investinglive.com/commodities/eia-weekly-us-crude-oil-inventories-2361k-vs-1313k-expected/",
-      "date": "2026-12-09"
+      "title": "Apollo's Slok: the Fed is fighting the wrong battle, with 6 signs AI capex is cooling",
+      "link": "https://investinglive.com/central-banks/apollo-s-slok-the-fed-is-fighting-the-wrong-battle-with-6-signs-ai-capex-is-cooling/",
+      "date": "2026-12-10"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "EUR/USD rallies ahead of the Fed decision. Is it too late for prop traders to buy?",
-      "link": "https://investinglive.com/forex/eur-usd-rallies-ahead-of-the-fed-decision-is-it-too-late-for-prop-traders-to-buy-0/",
-      "date": "2026-12-09"
+      "title": "AI-driven attacks have hit unemployment systems in at least 17 US states",
+      "link": "https://investinglive.com/news/us-jobless-portals-attack-news-hitting-the-ai-hacking-wave-is-spreading/",
+      "date": "2026-12-10"
     }
   ]
 }
