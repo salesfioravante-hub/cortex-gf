@@ -7,6 +7,27 @@
     {
       "cur": "USD",
       "source": "Fed",
+      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "link": "",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+      "link": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "USD",
+      "source": "Fed",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "link": "",
       "date": "2026-12-10"
@@ -22,21 +43,21 @@
       "cur": "JPY",
       "source": "BoJ",
       "title": "Basic Figures on Fails (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "date": "2026-12-10"
     },
     {
       "cur": "JPY",
       "source": "BoJ",
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "date": "2026-12-10"
     },
     {
       "cur": "JPY",
       "source": "BoJ",
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "date": "2026-12-10"
     },
     {
@@ -68,13 +89,6 @@
       "date": "2026-12-09"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Corporate Goods Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "date": "2026-12-09"
-    },
-    {
       "cur": "EUR",
       "source": "BCE",
       "title": "Philip R. Lane: Interview with Le Monde",
@@ -89,13 +103,6 @@
       "date": "2026-12-07"
     },
     {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve Board announces approval of application by First Bancorp",
-      "link": "",
-      "date": "2026-12-04"
-    },
-    {
       "cur": "EUR",
       "source": "BCE",
       "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
@@ -108,120 +115,113 @@
       "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
       "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
       "date": "2026-12-04"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
-      "link": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-10",
-      "date": "2026-12-01"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Can AI predict the next yen intervention? 3 reasons the robot can't name the day",
-      "link": "https://investinglive.com/forex/can-ai-predict-the-next-yen-intervention-3-reasons-the-robot-can-t-name-the-day/",
+      "title": "OpenAI introduces GPT 6.3 Astra",
+      "link": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "State Street says Japan has staked its credibility on the yen's mid-160s line",
-      "link": "https://investinglive.com/forex/state-street-says-japan-has-staked-its-credibility-on-the-yen-s-mid-160s-line/",
+      "title": "Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'",
+      "link": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Explainer: how Japan could use a Fed facility to fund its next yen intervention",
-      "link": "https://investinglive.com/forex/explainer-how-japan-could-use-a-fed-facility-to-fund-its-next-yen-intervention/",
+      "title": "US Senate advances funding bill to avert government shutdown",
+      "link": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nvidia to keep ownership of some exported AI chips as lawmakers' criticism continues",
-      "link": "https://investinglive.com/stocks/nvidia-to-keep-ownership-of-some-exported-ai-chips-as-lawmakers-criticism-continues/",
+      "title": "European stocks close lower across the board as the DAX leads the weekly declines",
+      "link": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Japan says US agrees a weak yen is undesirable, but USD/JPY shrugs near 161.60",
-      "link": "https://investinglive.com/forex/japan-says-us-agrees-a-weak-yen-is-undesirable-but-usd-jpy-shrugs-near-161-60/",
+      "title": "Nasdaq leads stock rebound as yields fall and crude slides despite hawkish Fed talk",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-leads-stock-rebound-as-yields-fall-and-crude-slides-despite-hawkish-fed-talk/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7088 (vs. estimate at 6.6902)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7088-vs-estimate-at-6-6902/",
+      "title": "The bi-partisan battle for affordability will pay a generational dividend, if you look in the right places",
+      "link": "https://investinglive.com/stocks/the-bi-partisan-battle-for-affordability-will-pay-a-generational-dividend-if-you-look-in-the-right-places/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBA staff warn AI sell-off could spill into Australia as stocks and the Aussie slide",
-      "link": "https://investinglive.com/central-banks/rba-staff-warn-ai-sell-off-could-spill-into-australia-as-stocks-and-the-aussie-slide/",
+      "title": "Bitcoin buyers had their shot above $50,000 this week but failed. Sellers are back in control.",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-buyers-had-their-shot-above-50-000-this-week-but-failed-sellers-are-back-in-control/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "GameStop's big week: record profit, bitcoin exit and a plan to double its share count",
-      "link": "https://investinglive.com/stocks/gamestop-s-big-week-record-profit-bitcoin-exit-and-a-plan-to-double-its-share-count/",
+      "title": "If you want to become a better prop trader, you need to shift your focus from gains to drawdowns",
+      "link": "https://investinglive.com/education/if-you-want-to-become-a-better-prop-trader-you-need-to-shift-your-focus-from-gains-to-drawdowns/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "UBS says the AI spending scare is about timing, not demand, and sticks with stocks",
-      "link": "https://investinglive.com/stocks/ubs-says-the-ai-spending-scare-is-about-timing-not-demand-and-sticks-with-stocks/",
+      "title": "Anthropic just dropped a nuclear bomb on the AI infrastructure buildout",
+      "link": "https://investinglive.com/stocks/anthropic-just-dropped-a-nuclear-bomb-on-the-ai-infrastructure-build-out/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6902 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6902-reuters-estimate/",
+      "title": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday’s rout",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Korea triggers Kospi sidecar as stocks dive 4%, Nikkei sinks 3% at Asia open",
-      "link": "https://investinglive.com/stocks/korea-triggers-kospi-sidecar-as-stocks-dive-4-nikkei-sinks-3-at-asia-open/",
+      "title": "Indian Rupee jumps as oil prices tumble on renewed hopes of Middle East de-escalation. What's next?",
+      "link": "https://investinglive.com/forex/indian-rupee-jumps-as-oil-prices-tumble-on-renewed-hopes-of-middle-east-de-escalation-what-s-next/",
       "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "S&P 500 futures today: Three trade ideas for prop traders",
-      "link": "https://investinglive.com/technical-analysis/s-p-500-futures-today-three-trade-ideas-for-prop-traders/",
-      "date": "2026-12-10"
+      "title": "investingLive European session wrap: US futures fight back as oil prices tumble",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
+      "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Costco's Q1 earnings beat leans on $0.73 of one-offs as sales rise 12.7%",
-      "link": "https://investinglive.com/stocks/costco-s-q1-earnings-beat-leans-on-0-73-of-one-offs-as-sales-rise-12-7/",
-      "date": "2026-12-10"
+      "title": "What a 100% win rate hid on a $5,000 Nasdaq prop trading account",
+      "link": "https://investinglive.com/education/what-a-100-win-rate-hid-on-a-5-000-nasdaq-prop-trading-account/",
+      "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "ERCOT disqualifies 18 Texas data center projects worth 11 GW in Abbott-ordered audit",
-      "link": "https://investinglive.com/stocks/ercot-disqualifies-18-texas-data-center-projects-worth-11-gw-in-abbott-ordered-audit/",
-      "date": "2026-12-10"
+      "title": "A prop trade challenger with a 25% win rate beat a perfect Nasdaq trading record. How did it happen?",
+      "link": "https://investinglive.com/education/a-prop-trade-challenger-with-a-25-win-rate-beat-a-perfect-nasdaq-trading-record-how-did-it-happen/",
+      "date": "2026-12-11"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Private credit: Morgan Stanley fund's redemptions fall 20%, and 2 in 3 requests are leftovers",
-      "link": "https://investinglive.com/stocks/private-credit-morgan-stanley-fund-s-redemptions-fall-20-and-2-in-3-requests-are-leftovers/",
-      "date": "2026-12-10"
+      "title": "Turnaround Friday in the works? US futures stage a strong comeback ahead of the Wall Street open",
+      "link": "https://investinglive.com/stocks/turnaround-friday-in-the-works-us-futures-stage-a-strong-comeback-ahead-of-the-wall-street-open/",
+      "date": "2026-12-11"
     }
   ]
 }
