@@ -1,11 +1,11 @@
 {
-  "asof": "2026-12-10",
+  "asof": "2026-12-11",
   "source": "FRED (USD via DFEDTARU, EUR via ECBDFR) + referência curada Meridiano (demais)",
   "status": "ok",
   "fred_ok": "2/2",
   "notes": [
     "USD: FRED DFEDTARU = 4% (2026-12-09)",
-    "EUR: FRED ECBDFR = 2.5% (2026-12-09)"
+    "EUR: FRED ECBDFR = 2.5% (2026-12-10)"
   ],
   "nota": "rate = taxa de política oficial (%). Verifica o input do carry; não o substitui. Curadas: conferir quando o BC decidir (ver cbcalendar.json).",
   "byCurrency": {
@@ -19,43 +19,43 @@
       "rate": 2.5,
       "src": "BCE — taxa de depósito (FRED ECBDFR)",
       "auto": true,
-      "asof": "2026-12-09"
+      "asof": "2026-12-10"
     },
     "GBP": {
       "rate": 4,
       "src": "BoE — Bank Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "JPY": {
       "rate": 0.75,
       "src": "BoJ — Policy Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "AUD": {
       "rate": 3.6,
       "src": "RBA — Cash Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "NZD": {
       "rate": 3,
       "src": "RBNZ — Official Cash Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "CAD": {
       "rate": 2.75,
       "src": "BoC — Overnight Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     },
     "CHF": {
       "rate": 0.25,
       "src": "SNB — Policy Rate",
       "auto": false,
-      "asof": "2026-12-10"
+      "asof": "2026-12-11"
     }
   }
 }
