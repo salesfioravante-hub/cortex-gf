@@ -12,16 +12,16 @@
   },
   "commodity": {
     "XAUUSD": {
-      "realYield": -2
+      "realYield": 0
     },
     "XAGUSD": {
-      "realYield": -1
+      "realYield": 0
     }
   },
   "values": {
     "vix": 26.23,
     "dxy": 124.5892,
-    "us10y": 4.92,
-    "realyield": 2.81
+    "us10y": 4.93,
+    "realyield": 2.8
   }
 }

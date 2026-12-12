@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-11",
+  "asof": "2026-12-12",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -121,6 +121,55 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
+      "link": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
+      "link": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "AUDUSD breaks out of its recent range to the downside. What comes next?",
+      "link": "https://investinglive.com/technical-analysis/audusd-breaks-out-of-its-recent-range-to-the-downside-what-comes-next/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact.",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-s-bear-market-is-brutal-but-one-major-technical-pattern-is-still-intact/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Fed’s Cook says at least two or three more rate hikes are in order",
+      "link": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nasdaq leads the U.S. stock rebound as key support holds",
+      "link": "https://investinglive.com/stocks/nasdaq-leads-the-u-s-stock-rebound-as-key-support-holds/",
+      "date": "2026-12-11"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "OpenAI introduces GPT 6.3 Astra",
       "link": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
       "date": "2026-12-11"
@@ -172,55 +221,6 @@
       "source": "ForexLive",
       "title": "If you want to become a better prop trader, you need to shift your focus from gains to drawdowns",
       "link": "https://investinglive.com/education/if-you-want-to-become-a-better-prop-trader-you-need-to-shift-your-focus-from-gains-to-drawdowns/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Anthropic just dropped a nuclear bomb on the AI infrastructure buildout",
-      "link": "https://investinglive.com/stocks/anthropic-just-dropped-a-nuclear-bomb-on-the-ai-infrastructure-build-out/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Morning Kickstart: USD and yields move lower as stocks stabilize after Thursday’s rout",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-and-yields-move-lower-as-stocks-stabilize-after-thursday-s-rout/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Indian Rupee jumps as oil prices tumble on renewed hopes of Middle East de-escalation. What's next?",
-      "link": "https://investinglive.com/forex/indian-rupee-jumps-as-oil-prices-tumble-on-renewed-hopes-of-middle-east-de-escalation-what-s-next/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive European session wrap: US futures fight back as oil prices tumble",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-us-futures-fight-back-as-oil-prices-tumble/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "What a 100% win rate hid on a $5,000 Nasdaq prop trading account",
-      "link": "https://investinglive.com/education/what-a-100-win-rate-hid-on-a-5-000-nasdaq-prop-trading-account/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "A prop trade challenger with a 25% win rate beat a perfect Nasdaq trading record. How did it happen?",
-      "link": "https://investinglive.com/education/a-prop-trade-challenger-with-a-25-win-rate-beat-a-perfect-nasdaq-trading-record-how-did-it-happen/",
-      "date": "2026-12-11"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Turnaround Friday in the works? US futures stage a strong comeback ahead of the Wall Street open",
-      "link": "https://investinglive.com/stocks/turnaround-friday-in-the-works-us-futures-stage-a-strong-comeback-ahead-of-the-wall-street-open/",
       "date": "2026-12-11"
     }
   ]
