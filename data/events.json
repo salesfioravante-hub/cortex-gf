@@ -7,13 +7,43 @@
     "FRED: 6 releases (EUA) — 2026-12-15 Producer Price Index; 2026-12-16 Advance Monthly Sales for Retail and Food Services; 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 0 eventos"
+    "ForexFactory: 21 eventos"
   ],
   "byCurrency": {
     "USD": {
       "date": "2026-12-15",
       "title": "Producer Price Index",
       "forecast": ""
+    },
+    "CAD": {
+      "date": "2026-12-14",
+      "title": "CPI m/m",
+      "forecast": "-0.4%"
+    },
+    "GBP": {
+      "date": "2026-12-15",
+      "title": "Unemployment Rate",
+      "forecast": "4.6%"
+    },
+    "NZD": {
+      "date": "2026-12-16",
+      "title": "GDP q/q",
+      "forecast": "0.5%"
+    },
+    "AUD": {
+      "date": "2026-12-17",
+      "title": "Employment Change",
+      "forecast": "20.5K"
+    },
+    "EUR": {
+      "date": "2026-12-17",
+      "title": "Main Refinancing Rate",
+      "forecast": "2.90%"
+    },
+    "JPY": {
+      "date": "2026-12-18",
+      "title": "BOJ Policy Rate",
+      "forecast": "<1.50%"
     }
   }
 }
