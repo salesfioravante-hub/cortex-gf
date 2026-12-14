@@ -1,9 +1,23 @@
 {
-  "asof": "2026-12-13",
+  "asof": "2026-12-14",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Bank of Japan Accounts (December 10)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "date": "2026-12-14"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Tankan (Dec.): Summary and Outline",
+      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "date": "2026-12-13"
+    },
     {
       "cur": "USD",
       "source": "Fed",
@@ -44,20 +58,6 @@
       "source": "BoJ",
       "title": "Basic Figures on Fails (Nov.)",
       "link": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
-      "date": "2026-12-10"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
-      "date": "2026-12-10"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "date": "2026-12-10"
     },
     {
@@ -121,107 +121,107 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Americas FX news wrap 11 Dec: It’s a Wrap: Fed talks hikes as oil slides 6%",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-11-dec-it-s-a-wrap-fed-talks-hikes-as-oil-slides-6/",
-      "date": "2026-12-11"
+      "title": "investingLive Asia-Pacific market news: Prop firm costs could jump 116-fold",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-prop-firm-costs-could-jump-116-fold/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq rebounds, but U.S. stocks fall for the week",
-      "link": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/",
-      "date": "2026-12-11"
+      "title": "CME's new market data rules and prop traders: what we know and what we don't yet",
+      "link": "https://investinglive.com/education/cme-s-new-market-data-rules-and-prop-traders-what-we-know-and-what-we-don-t-yet/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "What’s on tap next week? US retail sales and three big central bank decisions",
-      "link": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
-      "date": "2026-12-11"
+      "title": "NAB now sees four RBA rate cuts in 2027 starting in May, taking the cash rate to 3.85%",
+      "link": "https://investinglive.com/central-banks/nab-now-sees-four-rba-rate-cuts-in-2027-starting-in-may-taking-the-cash-rate-to-3-85/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AUDUSD breaks out of its recent range to the downside. What comes next?",
-      "link": "https://investinglive.com/technical-analysis/audusd-breaks-out-of-its-recent-range-to-the-downside-what-comes-next/",
-      "date": "2026-12-11"
+      "title": "CoreWeave exits the Nasdaq 100 after six months as Anthropic fast-tracks in: what changes",
+      "link": "https://investinglive.com/education/coreweave-exits-the-nasdaq-100-after-six-months-as-anthropic-fast-tracks-in-what-changes/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin's bear market is brutal, but one major technical pattern is still intact.",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-s-bear-market-is-brutal-but-one-major-technical-pattern-is-still-intact/",
-      "date": "2026-12-11"
+      "title": "UKMTO says tanker struck by projectile and set alight off Oman as it left Strait of Hormuz",
+      "link": "https://investinglive.com/commodities/ukmto-says-tanker-struck-by-projectile-and-set-alight-off-oman-as-it-left-strait-of-hormuz/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Fed’s Cook says at least two or three more rate hikes are in order",
-      "link": "https://investinglive.com/central-banks/fed-s-cook-says-at-least-two-or-three-more-rate-hikes-are-in-order/",
-      "date": "2026-12-11"
+      "title": "Rollover week on a prop challenge: why yesterday's levels can cost you today",
+      "link": "https://investinglive.com/education/rollover-week-on-a-prop-challenge-why-yesterday-s-levels-can-cost-you-today/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq leads the U.S. stock rebound as key support holds",
-      "link": "https://investinglive.com/stocks/nasdaq-leads-the-u-s-stock-rebound-as-key-support-holds/",
-      "date": "2026-12-11"
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7057 (vs. estimate at 6.6842)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7057-vs-estimate-at-6-6842/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "OpenAI introduces GPT 6.3 Astra",
-      "link": "https://investinglive.com/news/openai-introduces-gpt-6-3-astra/",
-      "date": "2026-12-11"
+      "title": "Microsoft's Brad Smith warns AI is 'slipping beyond our control', urges US law by mid-2027",
+      "link": "https://investinglive.com/stocks/microsoft-s-brad-smith-warns-ai-is-slipping-beyond-our-control-urges-us-law-by-mid-2027/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Fed's Waller says he supported 25 bps instead of 50 bps because dot plot was 'appropriately hawkish'",
-      "link": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
-      "date": "2026-12-11"
+      "title": "BP sells UK North Sea business to Serica for up to $3.6 billion, ending a six-decade run",
+      "link": "https://investinglive.com/stocks/bp-sells-uk-north-sea-business-to-serica-for-up-to-3-6-billion-ending-a-six-decade-run/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US Senate advances funding bill to avert government shutdown",
-      "link": "https://investinglive.com/news/us-senate-advances-funding-bill-to-avert-government-shutdown/",
-      "date": "2026-12-11"
+      "title": "OpenAI missed its enterprise sales target by 42% in November, adding to AI spending doubts",
+      "link": "https://investinglive.com/stocks/openai-missed-its-enterprise-sales-target-by-42-in-november-adding-to-ai-spending-doubts/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "European stocks close lower across the board as the DAX leads the weekly declines",
-      "link": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines/",
-      "date": "2026-12-11"
+      "title": "Nikkei jumps 2% on Tankan and chip rebound as oil shrugs off rival Hormuz mine claims",
+      "link": "https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq leads stock rebound as yields fall and crude slides despite hawkish Fed talk",
-      "link": "https://investinglive.com/technical-analysis/nasdaq-leads-stock-rebound-as-yields-fall-and-crude-slides-despite-hawkish-fed-talk/",
-      "date": "2026-12-11"
+      "title": "JPMorgan makes Meta a top 2027 pick on 23% revenue growth, sees AI 'peak burn' next year",
+      "link": "https://investinglive.com/stocks/jpmorgan-makes-meta-a-top-2027-pick-on-23-revenue-growth-sees-ai-peak-burn-next-year/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "The bi-partisan battle for affordability will pay a generational dividend, if you look in the right places",
-      "link": "https://investinglive.com/stocks/the-bi-partisan-battle-for-affordability-will-pay-a-generational-dividend-if-you-look-in-the-right-places/",
-      "date": "2026-12-11"
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6842 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6842-reuters-estimate/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin buyers had their shot above $50,000 this week but failed. Sellers are back in control.",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-buyers-had-their-shot-above-50-000-this-week-but-failed-sellers-are-back-in-control/",
-      "date": "2026-12-11"
+      "title": "Goldman sees S&P 500 at 8,700 by end-2027 as defensive rally hinges on earnings, not P/Es",
+      "link": "https://investinglive.com/stocks/goldman-sees-s-p-500-at-8-700-by-end-2027-as-defensive-rally-hinges-on-earnings-not-p-es/",
+      "date": "2026-12-14"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "If you want to become a better prop trader, you need to shift your focus from gains to drawdowns",
-      "link": "https://investinglive.com/education/if-you-want-to-become-a-better-prop-trader-you-need-to-shift-your-focus-from-gains-to-drawdowns/",
-      "date": "2026-12-11"
+      "title": "Japan firms trim inflation view to 2.5% as big manufacturers' mood hits a 35-year high",
+      "link": "https://investinglive.com/central-banks/japan-firms-trim-inflation-view-to-2-5-as-big-manufacturers-mood-hits-a-35-year-high/",
+      "date": "2026-12-14"
     }
   ]
 }
