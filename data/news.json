@@ -5,6 +5,20 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Announcement of the publication of the Governor's interview transcript",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "date": "2026-12-16"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "date": "2026-12-16"
+    },
+    {
       "cur": "EUR",
       "source": "BCE",
       "title": "ECB selects design for new euro banknotes",
@@ -38,13 +52,6 @@
       "title": "Bank of Japan Accounts (December 10)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "date": "2026-12-14"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Tankan (Dec.): Summary and Outline",
-      "link": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-      "date": "2026-12-13"
     },
     {
       "cur": "USD",
@@ -108,120 +115,113 @@
       "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
       "date": "2026-12-07"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
-      "date": "2026-12-04"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Japan trade deficit more than doubles to 1.22 trillion yen as exports miss, imports jump",
-      "link": "https://investinglive.com/news/japan-trade-deficit-more-than-doubles-to-1-22-trillion-yen-as-exports-miss-imports-jump/",
-      "date": "2026-12-15"
+      "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
+      "link": "https://investinglive.com/commodities/crude-oil-remains-under-pressure-as-stock-market-rout-weighs-on-demand-outlook/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Strategy has cut its bitcoin floor, but the bitcoin price has fallen faster",
-      "link": "https://investinglive.com/cryptocurrency/strategy-has-cut-its-bitcoin-floor-but-the-bitcoin-price-has-fallen-faster/",
-      "date": "2026-12-15"
+      "title": "Connecting the dots: What Micron's earnings could tell us about the inflation story",
+      "link": "https://investinglive.com/education/connecting-the-dots-what-micron-s-earnings-could-tell-us-about-the-inflation-story/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Two questions to ask before you trust any 2027 stock market forecast",
-      "link": "https://investinglive.com/education/two-questions-to-ask-before-you-trust-any-2027-stock-market-forecast/",
-      "date": "2026-12-15"
+      "title": "Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-as-tight-financial-conditions-and-weak-equity-markets-continue-to-bite/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Tesla wins EU vote on assisted driving after three concessions, final nod due in January",
-      "link": "https://investinglive.com/stocks/tesla-wins-eu-vote-on-assisted-driving-after-three-concessions-final-nod-due-in-january/",
-      "date": "2026-12-15"
+      "title": "Prop trading gold today as day traders wonder if a key support will hold",
+      "link": "https://investinglive.com/commodities/prop-trading-gold-today-as-day-traders-wonder-if-a-key-support-will-hold/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "South Korea buys gold for first time in 13 years as Australia sells almost half its stock",
-      "link": "https://investinglive.com/commodities/south-korea-buys-gold-for-first-time-in-13-years-as-australia-sells-almost-half-its-stock/",
-      "date": "2026-12-15"
+      "title": "Eurozone PMI disappoints as economic momentum loses traction in December",
+      "link": "https://investinglive.com/news/eurozone-pmi-disappoints-as-economic-momentum-loses-traction-in-december/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Australian business activity falls at fastest pace since May 2020 as flash PMI hits 42.4",
-      "link": "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/",
-      "date": "2026-12-15"
+      "title": "European stock market open: Stocks stay on the defensive despite US futures bounce",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-stay-on-the-defensive-despite-us-futures-bounce/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Oil: Private inventory survey shows a headline crude oil draw vs, build expected",
-      "link": "https://investinglive.com/commodities/oil-private-inventory-survey-shows-a-headline-crude-oil-draw-vs-build-expected/",
-      "date": "2026-12-15"
+      "title": "Gold remains stuck in a tight range amid lack of major catalysts as focus shifts to US PMI data",
+      "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-amid-lack-of-major-catalysts-as-focus-shifts-to-us-pmi-data/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views",
-      "link": "https://investinglive.com/stock-market-update/morgan-stanley-says-buy-the-dip-jpmorgan-cuts-its-target-one-fed-two-s-p-500-views/",
-      "date": "2026-12-15"
+      "title": "French economy stumbles further in December as services activity deteriorates - PMI data",
+      "link": "https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
-      "date": "2026-12-15"
+      "title": "Should you attempt a prop trading challenge during the holiday season?",
+      "link": "https://investinglive.com/education/should-you-attempt-a-prop-trading-challenge-during-the-holiday-season/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Another day, another fade as US stocks open higher then close on the lows of the day",
-      "link": "https://investinglive.com/stocks/another-day-another-fade-as-us-stocks-open-higher-then-close-on-the-lows-of-the-day/",
-      "date": "2026-12-15"
+      "title": "UK December flash services PMI 50.5 vs 52.9 expected",
+      "link": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "ICYMI - JPMorgan cuts 2027 S&P 500 target to 7,700, weeks after setting it at 8,200",
-      "link": "https://investinglive.com/stocks/icymi-jpmorgan-cuts-2027-s-p-500-target-to-7-700-weeks-after-setting-it-at-8-200/",
-      "date": "2026-12-15"
+      "title": "Germany December flash manufacturing PMI 52.1 vs 54.6 expected",
+      "link": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Economic and event calendar in Asia Wednesday, December 16, 2026.",
-      "link": "https://investinglive.com/news/economic-and-event-calendar-in-asia-wednesday-december-16-2026/",
-      "date": "2026-12-15"
+      "title": "Prop trading Nasdaq today as an early major bullish reversal may be in play",
+      "link": "https://investinglive.com/technical-analysis/prop-trading-nasdaq-today-as-an-early-major-bullish-reversal-may-be-in-play/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "EURUSD buyers are making a play with work to do. What do the buyers need to prove?",
-      "link": "https://investinglive.com/technical-analysis/eurusd-buyers-are-making-a-play-with-work-to-do-what-do-the-buyers-need-to-prove/",
-      "date": "2026-12-15"
+      "title": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-108/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AI usage is going vertical, and so is efficiency",
-      "link": "https://investinglive.com/stocks/ai-usage-is-going-vertical-and-so-is-efficiency/",
-      "date": "2026-12-15"
+      "title": "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
+      "link": "https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/",
+      "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Dow drops 600 points and sinks further into the red for 2026",
-      "link": "https://investinglive.com/stocks/dow-drops-600-points-and-sinks-further-into-the-red-for-2026/",
-      "date": "2026-12-15"
+      "title": "FX option expiries for 16 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-16-december-10am-new-york-cut/",
+      "date": "2026-12-16"
     }
   ]
 }
