@@ -7,6 +7,13 @@
     {
       "cur": "GBP",
       "source": "BoE",
+      "title": "Index-linked Treasury Stock",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
+      "date": "2026-12-16"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
       "title": "Announcement of the publication of the Governor's interview transcript",
       "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
       "date": "2026-12-16"
@@ -108,119 +115,112 @@
       "title": "First meeting of the Systemic Resilience Council",
       "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
       "date": "2026-12-09"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
-      "date": "2026-12-07"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Crude oil remains under pressure as stock market rout weighs on demand outlook",
-      "link": "https://investinglive.com/commodities/crude-oil-remains-under-pressure-as-stock-market-rout-weighs-on-demand-outlook/",
+      "title": "AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.",
+      "link": "https://investinglive.com/technical-analysis/audusd-falls-to-its-lowest-level-since-2025-nzdusd-trades-to-a-low-going-back-to-2009/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Connecting the dots: What Micron's earnings could tell us about the inflation story",
-      "link": "https://investinglive.com/education/connecting-the-dots-what-micron-s-earnings-could-tell-us-about-the-inflation-story/",
+      "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
+      "link": "https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin remains under pressure as tight financial conditions and weak equity markets continue to bite",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-remains-under-pressure-as-tight-financial-conditions-and-weak-equity-markets-continue-to-bite/",
+      "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards?",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-break-hourly-support-is-40-000-back-in-the-cards/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Prop trading gold today as day traders wonder if a key support will hold",
-      "link": "https://investinglive.com/commodities/prop-trading-gold-today-as-day-traders-wonder-if-a-key-support-will-hold/",
+      "title": "RBC cardholder data shows an acceleration in Canadian consumer spending",
+      "link": "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Eurozone PMI disappoints as economic momentum loses traction in December",
-      "link": "https://investinglive.com/news/eurozone-pmi-disappoints-as-economic-momentum-loses-traction-in-december/",
+      "title": "BofA highlights three things to watch for a bottom in semiconductor stocks",
+      "link": "https://investinglive.com/stocks/bofa-highlights-three-things-to-watch-for-a-bottom-in-semiconductor-stocks/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "European stock market open: Stocks stay on the defensive despite US futures bounce",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-stay-on-the-defensive-despite-us-futures-bounce/",
+      "title": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
+      "link": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold remains stuck in a tight range amid lack of major catalysts as focus shifts to US PMI data",
-      "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-amid-lack-of-major-catalysts-as-focus-shifts-to-us-pmi-data/",
+      "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA?",
+      "link": "https://investinglive.com/commodities/crude-oil-bounces-above-78-after-surprise-inventory-draw-can-buyers-clear-the-100-hour-ma/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "French economy stumbles further in December as services activity deteriorates - PMI data",
-      "link": "https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/",
+      "title": "Why Morgan Stanley isn't losing the faith in stock markets",
+      "link": "https://investinglive.com/stocks/morgan-stanley-isn-t-losing-the-faith/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Should you attempt a prop trading challenge during the holiday season?",
-      "link": "https://investinglive.com/education/should-you-attempt-a-prop-trading-challenge-during-the-holiday-season/",
+      "title": "USDCAD Technicals: The USDCAD stretches to a new high going back to March 2025. What next?",
+      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-stretches-to-a-new-high-going-back-to-march-2025-what-next/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "UK December flash services PMI 50.5 vs 52.9 expected",
-      "link": "https://investinglive.com/news/uk-december-flash-services-pmi-50-5-vs-52-9-expected/",
+      "title": "Buyers in the Nasdaq Composite and Nasdaq 100 are trying to give buyers some hope.",
+      "link": "https://investinglive.com/stocks/buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Germany December flash manufacturing PMI 52.1 vs 54.6 expected",
-      "link": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
+      "title": "NAHB housing market index for December 24 versus 25 estimate. Last month 25.",
+      "link": "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Prop trading Nasdaq today as an early major bullish reversal may be in play",
-      "link": "https://investinglive.com/technical-analysis/prop-trading-nasdaq-today-as-an-early-major-bullish-reversal-may-be-in-play/",
+      "title": "US October business inventories +0.7% vs +0.7% expected",
+      "link": "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-108/",
+      "title": "US December S&P Global flash services PMI 51.7 vs 54.4 expected",
+      "link": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "UK inflation comes in a touch softer in November but the BOE is unlikely to budge",
-      "link": "https://investinglive.com/news/uk-inflation-comes-in-a-touch-softer-in-november-but-the-boe-is-unlikely-to-budge/",
+      "title": "Gold breaks hourly support as the US dollar and yields rise. What next for the precious metal?",
+      "link": "https://investinglive.com/commodities/gold-breaks-hourly-support-as-the-us-dollar-and-yields-rise-what-next-for-the-precious-metal/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX option expiries for 16 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-16-december-10am-new-york-cut/",
+      "title": "US November industrial production -0.1% vs +0.1% expected",
+      "link": "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/",
       "date": "2026-12-16"
     }
   ]
