@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Developments in Real Exports and Real Imports",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "date": "2026-12-17"
+    },
+    {
       "cur": "GBP",
       "source": "BoE",
       "title": "Index-linked Treasury Stock",
@@ -51,13 +58,6 @@
       "source": "BoJ",
       "title": "Tankan (Dec.): Comprehensive Data Set",
       "link": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
-      "date": "2026-12-14"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "date": "2026-12-14"
     },
     {
@@ -121,107 +121,107 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold may have a renewed source of support: fear that AI could break encryption",
-      "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
+      "title": "AI investing is about more than productivity. Companies will also spend billions protecting themselves from AI.",
+      "link": "https://investinglive.com/stocks/ai-investing-is-about-more-than-productivity-companies-will-also-spend-billions-protecting-themselves-from-ai/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US cable warned $1.2 billion of smuggled AI chips and hardware had reached China",
-      "link": "https://investinglive.com/stocks/us-cable-warned-1-2-billion-of-smuggled-ai-chips-and-hardware-had-reached-china/",
+      "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-rally-as-risk-sentiment-picks-up-ahead-of-the-boe-and-ecb/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/",
+      "title": "Gold reverses the post-US PMI dip, but remains rangebound ahead of holiday lull",
+      "link": "https://investinglive.com/commodities/gold-reverses-the-post-us-pmi-dip-but-remains-rangebound-ahead-of-holiday-lull/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
-      "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+      "title": "French business confidence improves slightly but remains subdued in December",
+      "link": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
-      "link": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
+      "title": "FX chart of the day: USD/JPY continues to play with fire ahead of the BOJ",
+      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
-      "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
+      "title": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
-      "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+      "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7241 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7241-reuters-estimate/",
+      "title": "FX option expiries for 17 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-17-december-10am-new-york-cut/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
-      "link": "https://investinglive.com/central-banks/bank-of-england-preview-a-rise-to-4-25-is-favoured-but-it-could-come-down-to-one-vote/",
+      "title": "Wall Street bounces back but how convincing was the rebound really?",
+      "link": "https://investinglive.com/stocks/wall-street-bounces-back-but-how-convincing-was-the-rebound-really/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "China has moved five times to steady its stocks. The CSI 300 is back where it started",
-      "link": "https://investinglive.com/stock-market-update/china-has-moved-five-times-to-steady-its-stocks-the-csi-300-is-back-where-it-started/",
-      "date": "2026-12-16"
+      "title": "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
+      "link": "https://investinglive.com/central-banks/the-boe-and-ecb-take-centre-stage-as-the-central-bank-bonanza-comes-back-into-focus-today/",
+      "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Oracle shares jump 10% after earnings, so why did analysts cut their price targets?",
-      "link": "https://investinglive.com/stocks/oracle-shares-jump-10-after-earnings-so-why-did-analysts-cut-their-price-targets/",
-      "date": "2026-12-16"
+      "title": "investingLive Asia-Pacific market news: chip shares rebound",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Oil jumps, European gas falls: why the Gulf war premium has split in two",
-      "link": "https://investinglive.com/commodities/oil-jumps-european-gas-falls-why-the-gulf-war-premium-has-split-in-two/",
-      "date": "2026-12-16"
+      "title": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide?",
+      "link": "https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/",
+      "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk?",
-      "link": "https://investinglive.com/stocks/apollo-and-goldman-discuss-new-way-to-fund-nvidia-chip-purchases-who-holds-the-risk/",
-      "date": "2026-12-16"
+      "title": "Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea",
+      "link": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+      "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Goldman sees a $25 billion race to bypass Hormuz by 2028, but can it be protected?",
-      "link": "https://investinglive.com/commodities/goldman-sees-a-25-billion-race-to-bypass-hormuz-by-2028-but-can-it-be-protected/",
-      "date": "2026-12-16"
+      "title": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one",
+      "link": "https://investinglive.com/cryptocurrency/ai-finds-a-new-route-to-bitcoin-s-private-keys-but-it-is-far-slower-than-the-old-one/",
+      "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
-      "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
-      "date": "2026-12-16"
+      "title": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
+      "link": "https://investinglive.com/commodities/copper-rises-from-a-one-year-low-is-dr-copper-still-warning-of-a-slowdown/",
+      "date": "2026-12-17"
     }
   ]
 }
