@@ -1,34 +1,29 @@
 {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 5 releases (EUA) — 2026-12-16 Advance Monthly Sales for Retail and Food Services; 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State",
+    "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State; 2026-12-23 Personal Income and Outlays",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 15 eventos"
+    "ForexFactory: 11 eventos"
   ],
   "byCurrency": {
     "USD": {
-      "date": "2026-12-16",
-      "title": "Advance Monthly Sales for Retail and Food Services",
+      "date": "2026-12-23",
+      "title": "Gross Domestic Product",
       "forecast": ""
-    },
-    "GBP": {
-      "date": "2026-12-16",
-      "title": "CPI y/y",
-      "forecast": "3.7%"
-    },
-    "NZD": {
-      "date": "2026-12-16",
-      "title": "GDP q/q",
-      "forecast": "0.5%"
     },
     "AUD": {
       "date": "2026-12-17",
       "title": "Employment Change",
       "forecast": "21.5K"
+    },
+    "GBP": {
+      "date": "2026-12-17",
+      "title": "Monetary Policy Summary",
+      "forecast": ""
     },
     "EUR": {
       "date": "2026-12-17",

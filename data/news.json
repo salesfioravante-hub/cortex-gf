@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-16",
+  "asof": "2026-12-17",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -16,6 +16,13 @@
       "source": "BoE",
       "title": "Announcement of the publication of the Governor's interview transcript",
       "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+      "date": "2026-12-16"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+      "link": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "date": "2026-12-16"
     },
     {
@@ -51,13 +58,6 @@
       "source": "BoJ",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "date": "2026-12-14"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Bank of Japan Accounts (December 10)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "date": "2026-12-14"
     },
     {
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AUDUSD falls to its lowest level since 2025. NZDUSD trades to a low going back to 2009.",
-      "link": "https://investinglive.com/technical-analysis/audusd-falls-to-its-lowest-level-since-2025-nzdusd-trades-to-a-low-going-back-to-2009/",
+      "title": "Gold may have a renewed source of support: fear that AI could break encryption",
+      "link": "https://investinglive.com/commodities/gold-may-have-a-renewed-source-of-support-fear-that-ai-could-break-encryption/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US cable warned $1.2 billion of smuggled AI chips and hardware had reached China",
+      "link": "https://investinglive.com/stocks/us-cable-warned-1-2-billion-of-smuggled-ai-chips-and-hardware-had-reached-china/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7087 (vs. estimate at 6.7241)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7087-vs-estimate-at-6-7241/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Australian unemployment falls to 4.8%, but 42,000 full-time jobs disappear",
+      "link": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "ECB set to lift rates to 2.75%, but is the third hike of 2026 also the last?",
+      "link": "https://investinglive.com/central-banks/ecb-set-to-lift-rates-to-2-75-but-is-the-third-hike-of-2026-also-the-last/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Anthropic to help pay interest on $5.25 billion data centre bond as yield nears 11%",
+      "link": "https://investinglive.com/stocks/anthropic-to-help-pay-interest-on-5-25-billion-data-centre-bond-as-yield-nears-11/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Australia jobs data: Unemployment rate 4.8% (expected 4.9%, prior 4.9%)",
+      "link": "https://investinglive.com/news/australia-jobs-data-unemployment-rate-4-8-expected-4-9-prior-4-9/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7241 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7241-reuters-estimate/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bank of England preview: a rise to 4.25% is favoured, but it could come down to one vote",
+      "link": "https://investinglive.com/central-banks/bank-of-england-preview-a-rise-to-4-25-is-favoured-but-it-could-come-down-to-one-vote/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China has moved five times to steady its stocks. The CSI 300 is back where it started",
+      "link": "https://investinglive.com/stock-market-update/china-has-moved-five-times-to-steady-its-stocks-the-csi-300-is-back-where-it-started/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nvidia eyes $17 billion Anthropic chip deal, but the stock is still below key levels",
-      "link": "https://investinglive.com/stocks/nvidia-eyes-17-billion-anthropic-chip-deal-but-the-stock-is-still-below-key-levels/",
+      "title": "Oracle shares jump 10% after earnings, so why did analysts cut their price targets?",
+      "link": "https://investinglive.com/stocks/oracle-shares-jump-10-after-earnings-so-why-did-analysts-cut-their-price-targets/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin technicals: Sellers break hourly support. Is $40,000 back in the cards?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-sellers-break-hourly-support-is-40-000-back-in-the-cards/",
+      "title": "Oil jumps, European gas falls: why the Gulf war premium has split in two",
+      "link": "https://investinglive.com/commodities/oil-jumps-european-gas-falls-why-the-gulf-war-premium-has-split-in-two/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBC cardholder data shows an acceleration in Canadian consumer spending",
-      "link": "https://investinglive.com/news/rbc-cardholder-data-shows-an-acceleration-in-canadian-consumer-spending/",
+      "title": "Apollo and Goldman discuss new way to fund Nvidia chip purchases: who holds the risk?",
+      "link": "https://investinglive.com/stocks/apollo-and-goldman-discuss-new-way-to-fund-nvidia-chip-purchases-who-holds-the-risk/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "BofA highlights three things to watch for a bottom in semiconductor stocks",
-      "link": "https://investinglive.com/stocks/bofa-highlights-three-things-to-watch-for-a-bottom-in-semiconductor-stocks/",
+      "title": "Goldman sees a $25 billion race to bypass Hormuz by 2028, but can it be protected?",
+      "link": "https://investinglive.com/commodities/goldman-sees-a-25-billion-race-to-bypass-hormuz-by-2028-but-can-it-be-protected/",
       "date": "2026-12-16"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Atlanta Fed GDPNow Q4 tracker 1.7% vs 1.5% prior",
-      "link": "https://investinglive.com/news/atlanta-fed-gdpnow-q4-tracker-1-7-vs-1-5-prior/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Crude oil bounces above $78 after surprise inventory draw. Can buyers clear the 100-hour MA?",
-      "link": "https://investinglive.com/commodities/crude-oil-bounces-above-78-after-surprise-inventory-draw-can-buyers-clear-the-100-hour-ma/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Why Morgan Stanley isn't losing the faith in stock markets",
-      "link": "https://investinglive.com/stocks/morgan-stanley-isn-t-losing-the-faith/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "USDCAD Technicals: The USDCAD stretches to a new high going back to March 2025. What next?",
-      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-stretches-to-a-new-high-going-back-to-march-2025-what-next/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Buyers in the Nasdaq Composite and Nasdaq 100 are trying to give buyers some hope.",
-      "link": "https://investinglive.com/stocks/buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "NAHB housing market index for December 24 versus 25 estimate. Last month 25.",
-      "link": "https://investinglive.com/news/nahb-housing-market-index-for-december-24-versus-25-estimate-last-month-25/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US October business inventories +0.7% vs +0.7% expected",
-      "link": "https://investinglive.com/news/us-october-business-inventories-0-7-vs-0-7-expected/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US December S&P Global flash services PMI 51.7 vs 54.4 expected",
-      "link": "https://investinglive.com/news/us-december-s-p-global-flash-services-pmi-51-7-vs-54-4-expected/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold breaks hourly support as the US dollar and yields rise. What next for the precious metal?",
-      "link": "https://investinglive.com/commodities/gold-breaks-hourly-support-as-the-us-dollar-and-yields-rise-what-next-for-the-precious-metal/",
-      "date": "2026-12-16"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US November industrial production -0.1% vs +0.1% expected",
-      "link": "https://investinglive.com/news/us-november-industrial-production-0-1-vs-0-1-expected/",
+      "title": "Oil settles circa 3% higher as tanker attacks and a US stock draw trump surplus fears",
+      "link": "https://investinglive.com/commodities/oil-settles-circa-3-higher-as-tanker-attacks-and-a-us-stock-draw-trump-surplus-fears/",
       "date": "2026-12-16"
     }
   ]
