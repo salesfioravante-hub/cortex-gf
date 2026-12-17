@@ -7,6 +7,13 @@
     {
       "cur": "USD",
       "source": "Fed",
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "link": "",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "USD",
+      "source": "Fed",
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "link": "",
       "date": "2026-12-17"
@@ -21,7 +28,7 @@
     {
       "cur": "EUR",
       "source": "BCE",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
       "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
       "date": "2026-12-17"
     },
@@ -42,13 +49,6 @@
     {
       "cur": "GBP",
       "source": "BoE",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
       "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
       "date": "2026-12-17"
@@ -58,6 +58,13 @@
       "source": "BoE",
       "title": "Monetary Policy Committee dates for 2028",
       "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "date": "2026-12-17"
     },
     {
@@ -108,16 +115,37 @@
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
       "link": "",
       "date": "2026-12-11"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-      "link": "",
-      "date": "2026-12-10"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The Nasdaq composite and Nasdaq 100 are taking back some bearish technical breaks today.",
+      "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-taking-back-some-bearish-technical-breaks-today/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "AUDUSD corrective rally tests the old floor. Can buyers get through line in the sand?",
+      "link": "https://investinglive.com/technical-analysis/audusd-corrective-rally-tests-the-old-floor-can-buyers-get-through-line-in-the-sand/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks rally as the ECB hikes and the Bank of England holds",
+      "link": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "USDCHF corrects after a 456-pip rally, but buyers lean against the 100-hour MA. What next?",
+      "link": "https://investinglive.com/technical-analysis/usdchf-corrects-after-a-456-pip-rally-but-buyers-lean-against-the-100-hour-ma-what-next/",
+      "date": "2026-12-17"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -128,7 +156,7 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US House votes to override Trump's Epstein files veto",
+      "title": "US House votes to override Trump's Epstein files veto (update: Senate too)",
       "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
       "date": "2026-12-17"
     },
@@ -193,34 +221,6 @@
       "source": "ForexLive",
       "title": "US November housing starts 1.191m vs 1.254m expected",
       "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected",
-      "link": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Morning Kickstart | Pound slips after surprise BOE hold as ECB decision looms",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-pound-slips-after-surprise-boe-hold-as-ecb-decision-looms/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Trading crude oil in a prop trading challenge? These are the price levels to watch as WTI hits $80",
-      "link": "https://investinglive.com/commodities/trading-crude-oil-in-a-prop-trading-challenge-these-are-the-price-levels-to-watch-as-wti-hits-80/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Fed’s Hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow",
-      "link": "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/",
       "date": "2026-12-17"
     }
   ]
