@@ -5,25 +5,67 @@
   "provider": "RSS BC",
   "items": [
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Developments in Real Exports and Real Imports",
-      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "link": "",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "link": "",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Monetary policy decisions",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "date": "2026-12-17"
     },
     {
       "cur": "GBP",
       "source": "BoE",
-      "title": "Index-linked Treasury Stock",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026",
-      "date": "2026-12-16"
+      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+      "date": "2026-12-17"
     },
     {
       "cur": "GBP",
       "source": "BoE",
-      "title": "Announcement of the publication of the Governor's interview transcript",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
-      "date": "2026-12-16"
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Monetary Policy Committee dates for 2028",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "date": "2026-12-17"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Developments in Real Exports and Real Imports",
+      "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "date": "2026-12-17"
     },
     {
       "cur": "JPY",
@@ -68,159 +110,117 @@
       "date": "2026-12-11"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-      "date": "2026-12-11"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
       "link": "",
       "date": "2026-12-10"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Frank Elderson: Interview with Milano Finanza",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-      "date": "2026-12-10"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve issues FOMC statement",
-      "link": "",
-      "date": "2026-12-09"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-      "link": "",
-      "date": "2026-12-09"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-      "date": "2026-12-09"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "First meeting of the Systemic Resilience Council",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
-      "date": "2026-12-09"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AI investing is about more than productivity. Companies will also spend billions protecting themselves from AI.",
-      "link": "https://investinglive.com/stocks/ai-investing-is-about-more-than-productivity-companies-will-also-spend-billions-protecting-themselves-from-ai/",
+      "title": "Nvidia shares are trading sharply higher with markets reacting positively to Commerce Sec. Lutnick's testimony",
+      "link": "https://investinglive.com/stocks/nvidia-shares-are-trading-sharply-higher-with-markets-reacting-positively-to-commerce-sec-lutnick-s-testimony/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "European stock market open: Stocks rally as risk sentiment picks up ahead of the BOE and ECB",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-rally-as-risk-sentiment-picks-up-ahead-of-the-boe-and-ecb/",
+      "title": "US House votes to override Trump's Epstein files veto",
+      "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold reverses the post-US PMI dip, but remains rangebound ahead of holiday lull",
-      "link": "https://investinglive.com/commodities/gold-reverses-the-post-us-pmi-dip-but-remains-rangebound-ahead-of-holiday-lull/",
+      "title": "US November pending home sales -0.6% vs -0.1% expected",
+      "link": "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "French business confidence improves slightly but remains subdued in December",
-      "link": "https://investinglive.com/news/french-business-confidence-improves-slightly-but-remains-subdued-in-december/",
+      "title": "Crude oil futures (February) are trading higher and taking baby steps to the upside. What next?",
+      "link": "https://investinglive.com/commodities/crude-oil-futures-february-are-trading-higher-and-taking-baby-steps-to-the-upside-what-next/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX chart of the day: USD/JPY continues to play with fire ahead of the BOJ",
-      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-continues-to-play-with-fire-ahead-of-the-boj/",
+      "title": "ECB's Lagarde: Inflation to remain somewhat above target in 2028",
+      "link": "https://investinglive.com/central-banks/ecb-s-lagarde-inflation-to-remain-somewhat-above-target-in-2028/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "What are the main events for today?",
-      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-109/",
+      "title": "Fed's Goolsbee:  Inflation drivers shifting from supply shocks to demand overheating",
+      "link": "https://investinglive.com/central-banks/fed-s-goolsbee-inflation-drivers-shifting-from-supply-shocks-to-demand-overheating/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
-      "link": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/",
+      "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
+      "link": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX option expiries for 17 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-17-december-10am-new-york-cut/",
+      "title": "US initial claims for the current week 181K vs 195K estimate",
+      "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Wall Street bounces back but how convincing was the rebound really?",
-      "link": "https://investinglive.com/stocks/wall-street-bounces-back-but-how-convincing-was-the-rebound-really/",
+      "title": "US November import price index +0.8% m/m vs -0.4% expected",
+      "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "The BOE and ECB take centre stage as the central bank bonanza comes back into focus today",
-      "link": "https://investinglive.com/central-banks/the-boe-and-ecb-take-centre-stage-as-the-central-bank-bonanza-comes-back-into-focus-today/",
+      "title": "Canada November PPI -2.9% vs -0.1% expected",
+      "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: chip shares rebound",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/",
+      "title": "US November housing starts 1.191m vs 1.254m expected",
+      "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Preview: BOJ set to raise rates to 1.5% on Friday, but can it stop the yen's slide?",
-      "link": "https://investinglive.com/central-banks/preview-boj-set-to-raise-rates-to-1-5-on-friday-but-can-it-stop-the-yen-s-slide/",
+      "title": "ECB raises key interest rates by 25 bps in December monetary policy meeting, as expected",
+      "link": "https://investinglive.com/central-banks/ecb-raises-key-interest-rates-by-25-bps-in-december-monetary-policy-meeting-as-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nikkei jumps more than 2% as chip shares rebound, but foreign investors sell Korea",
-      "link": "https://investinglive.com/stock-market-update/nikkei-jumps-more-than-2-as-chip-shares-rebound-but-foreign-investors-sell-korea/",
+      "title": "Morning Kickstart | Pound slips after surprise BOE hold as ECB decision looms",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-pound-slips-after-surprise-boe-hold-as-ecb-decision-looms/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AI finds a new route to Bitcoin's private keys, but it is far slower than the old one",
-      "link": "https://investinglive.com/cryptocurrency/ai-finds-a-new-route-to-bitcoin-s-private-keys-but-it-is-far-slower-than-the-old-one/",
+      "title": "Trading crude oil in a prop trading challenge? These are the price levels to watch as WTI hits $80",
+      "link": "https://investinglive.com/commodities/trading-crude-oil-in-a-prop-trading-challenge-these-are-the-price-levels-to-watch-as-wti-hits-80/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Copper rises from a one-year low: is 'Dr Copper' still warning of a slowdown?",
-      "link": "https://investinglive.com/commodities/copper-rises-from-a-one-year-low-is-dr-copper-still-warning-of-a-slowdown/",
+      "title": "Fed’s Hammack sees a few more rate hikes in 2027 as concerns over inflationary mindset grow",
+      "link": "https://investinglive.com/central-banks/fed-s-hammack-sees-a-few-more-rate-hikes-in-2027-as-concerns-over-inflationary-mindset-grow/",
       "date": "2026-12-17"
     }
   ]
