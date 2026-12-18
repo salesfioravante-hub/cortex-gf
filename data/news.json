@@ -5,6 +5,27 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "date": "2026-12-18"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "date": "2026-12-18"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+      "date": "2026-12-18"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Change in the Guideline for Money Market Operations",
@@ -82,32 +103,11 @@
       "date": "2026-12-17"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Monetary Policy Committee dates for 2028",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "date": "2026-12-17"
-    },
-    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Developments in Real Exports and Real Imports",
       "link": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "ECB selects design for new euro banknotes",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-      "date": "2026-12-14"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
-      "date": "2026-12-14"
     },
     {
       "cur": "USD",
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "BOJ governor Ueda sticks to the familiar script as focus turns to upcoming wage talks",
-      "link": "https://investinglive.com/central-banks/boj-governor-ueda-sticks-to-the-familiar-script-as-focus-turns-to-upcoming-wage-talks/",
+      "title": "Williams says policy needs to be more restrictive as demand becomes the \"new thing\" for inflation",
+      "link": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "FX option expiries for 18 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-18-december-10am-new-york-cut/",
+      "title": "Canada October retail sales -1.0% vs -1.5% expected",
+      "link": "https://investinglive.com/news/canada-october-retail-sales-1-0-vs-1-5-expected/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Here's why the BOJ might not have the luxury of patience on rate hikes next year",
-      "link": "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/",
+      "title": "Morning Kickstart: BOJ hikes rates, the USD is mixed and stocks mixed too",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "BOJ takes interest rates back to 1995 but where does that leave the yen?",
-      "link": "https://investinglive.com/central-banks/boj-takes-interest-rates-back-to-1995-but-where-does-that-leave-the-yen/",
+      "title": "investingLive European news wrap: BoJ Ueda disappoints hawks, ECB policymakers keep 2027 hike on the table",
+      "link": "https://investinglive.com/news/investinglive-european-news-wrap-boj-ueda-disappoints-hawks-ecb-policymakers-keep-2027-hike-on-the-table/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-pacific market news wrap: Japan raises rates to a 31-year high",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/",
+      "title": "MetaTrader 5 (MT5) Explained: Features, Setup & First Trade",
+      "link": "https://investinglive.com/education/metatrader-5-mt5-explained-features-setup-first-trade/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Goldman sees Brent averaging $7 above US oil in 2027 as shipping costs stay high",
-      "link": "https://investinglive.com/commodities/goldman-sees-brent-averaging-7-above-us-oil-in-2027-as-shipping-costs-stay-high/",
+      "title": "Nasdaq futures jumped 3.7%. Is it too late to buy? Key levels for prop traders & day traders today",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-jumped-3-7-is-it-too-late-to-buy-key-levels-for-prop-traders-day-traders-today/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Why is the yen still weak when Japan keeps raising interest rates?",
-      "link": "https://investinglive.com/central-banks/why-is-the-yen-still-weak-when-japan-keeps-raising-interest-rates/",
+      "title": "How have interest rate expectations changed after this week's events?",
+      "link": "https://investinglive.com/central-banks/how-have-interest-rate-expectations-changed-after-this-week-s-events-12/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bank of Japan signals more rate hikes after 7-2 vote: how soon is the next one?  Alt headlines:",
-      "link": "https://investinglive.com/central-banks/bank-of-japan-signals-more-rate-hikes-after-7-2-vote-how-soon-is-the-next-one-alt-headlines/",
+      "title": "ECB policymakers keep another rate hike on the table as inflation concerns persist, but data will have the final say",
+      "link": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Japan plans higher company taxes by 2031 to help pay for a record defence buildup",
-      "link": "https://investinglive.com/news/japan-plans-higher-company-taxes-by-2031-to-help-pay-for-a-record-defence-buildup/",
+      "title": "Zcash upgrades its quantum defences, but macro headwinds persist. What's next?",
+      "link": "https://investinglive.com/cryptocurrency/zcash-upgrades-its-quantum-defences-but-macro-headwinds-persist-what-s-next/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USD/JPY has extended its losses today towards 161.10 ahead of expected BOJ hike",
-      "link": "https://investinglive.com/central-banks/usd-jpy-has-extended-its-losses-today-towards-161-10-ahead-of-expected-boj-hike/",
+      "title": "Crude oil gets a double boost as growth concerns ease and geopolitical tensions flare up",
+      "link": "https://investinglive.com/commodities/crude-oil-gets-a-double-boost-as-growth-concerns-ease-and-geopolitical-tensions-flare-up-what-s-next/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bank of Japan raises interest rates to 1.50%, as widely expected",
-      "link": "https://investinglive.com/central-banks/bank-of-japan-raises-interest-rates-to-1-50-as-widely-expected/",
+      "title": "Bitcoin rebounds amid a better risk sentiment, but the Fed remains a bigger problem",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-rebounds-amid-a-better-risk-sentiment-but-the-fed-remains-a-bigger-problem/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "ECB raises rates to 2.75%: why its own forecasts leave room for one more hike",
-      "link": "https://investinglive.com/central-banks/ecb-raises-rates-to-2-75-why-its-own-forecasts-leave-room-for-one-more-hike/",
+      "title": "Gold remains stuck in a tight range as the very thing supporting prices also caps the upside",
+      "link": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin ETF short interest hits a record as quantum fears deepen, JPMorgan says",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-etf-short-interest-hits-a-record-as-quantum-fears-deepen-jpmorgan-says/",
+      "title": "What are the main events for today?",
+      "link": "https://investinglive.com/news/what-are-the-main-events-for-today-110/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AI's next bottleneck is heat and power: why CICC likes liquid cooling for 2027",
-      "link": "https://investinglive.com/stocks/ai-s-next-bottleneck-is-heat-and-power-why-cicc-likes-liquid-cooling-for-2027/",
+      "title": "UK retail sales surprise to the upside in November but Black Friday flatters the figures",
+      "link": "https://investinglive.com/news/uk-retail-sales-surprise-to-the-upside-in-november-but-black-friday-flatters-the-figures/",
       "date": "2026-12-18"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7015)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7015/",
+      "title": "Germany consumer sentiment worsens as Christmas spending fails to deliver",
+      "link": "https://investinglive.com/news/germany-consumer-sentiment-worsens-as-christmas-spending-fails-to-deliver/",
       "date": "2026-12-18"
     }
   ]
