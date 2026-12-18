@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-17",
+  "asof": "2026-12-18",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
@@ -7,28 +7,13 @@
     "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State; 2026-12-23 Personal Income and Outlays",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 11 eventos"
+    "ForexFactory: 3 eventos"
   ],
   "byCurrency": {
     "USD": {
       "date": "2026-12-23",
       "title": "Gross Domestic Product",
       "forecast": ""
-    },
-    "AUD": {
-      "date": "2026-12-17",
-      "title": "Employment Change",
-      "forecast": "21.5K"
-    },
-    "GBP": {
-      "date": "2026-12-17",
-      "title": "Monetary Policy Summary",
-      "forecast": ""
-    },
-    "EUR": {
-      "date": "2026-12-17",
-      "title": "Main Refinancing Rate",
-      "forecast": "2.90%"
     },
     "JPY": {
       "date": "2026-12-18",

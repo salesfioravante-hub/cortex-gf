@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-17",
+  "asof": "2026-12-18",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "The Nasdaq composite and Nasdaq 100 are taking back some bearish technical breaks today.",
-      "link": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-taking-back-some-bearish-technical-breaks-today/",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7015 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7015-reuters-estimate/",
+      "date": "2026-12-18"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan core inflation hits one-year high, but the BoJ's underlying gauge hasn't moved",
+      "link": "https://investinglive.com/central-banks/japan-core-inflation-hits-one-year-high-but-the-boj-s-underlying-gauge-hasn-t-moved/",
+      "date": "2026-12-18"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Micron beat forecasts, so why did its shares fall 8%? Five clues from the call",
+      "link": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/",
+      "date": "2026-12-18"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Microsoft is Morgan Stanley's top software pick for 2027. It was for 2026 too",
+      "link": "https://investinglive.com/stocks/microsoft-is-morgan-stanley-s-top-software-pick-for-2027-it-was-for-2026-too/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "AUDUSD corrective rally tests the old floor. Can buyers get through line in the sand?",
-      "link": "https://investinglive.com/technical-analysis/audusd-corrective-rally-tests-the-old-floor-can-buyers-get-through-line-in-the-sand/",
+      "title": "Japan November core CPI rises 2.6% y/y, as expected, the fastest pace in a year",
+      "link": "https://investinglive.com/news/japan-november-core-cpi-rises-2-6-y-y-as-expected-the-fastest-pace-in-a-year/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "European stocks rally as the ECB hikes and the Bank of England holds",
-      "link": "https://investinglive.com/news/european-stocks-rally-as-the-ecb-hikes-and-the-bank-of-england-holds/",
+      "title": "The yield curve is close to a recession signal. How much of its record belongs to oil?",
+      "link": "https://investinglive.com/commodities/the-yield-curve-is-close-to-a-recession-signal-how-much-of-its-record-belongs-to-oil/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USDCHF corrects after a 456-pip rally, but buyers lean against the 100-hour MA. What next?",
-      "link": "https://investinglive.com/technical-analysis/usdchf-corrects-after-a-456-pip-rally-but-buyers-lean-against-the-100-hour-ma-what-next/",
+      "title": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours",
+      "link": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nvidia shares are trading sharply higher with markets reacting positively to Commerce Sec. Lutnick's testimony",
-      "link": "https://investinglive.com/stocks/nvidia-shares-are-trading-sharply-higher-with-markets-reacting-positively-to-commerce-sec-lutnick-s-testimony/",
+      "title": "JPMorgan names 68 top growth stock picks for 2027, and Nvidia is not one of them",
+      "link": "https://investinglive.com/stocks/jpmorgan-names-68-top-growth-stock-picks-for-2027-and-nvidia-is-not-one-of-them/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US House votes to override Trump's Epstein files veto (update: Senate too)",
-      "link": "https://investinglive.com/news/us-house-votes-to-override-trump-s-epstein-files-veto/",
+      "title": "New Zealand trade deficit halves in November, but food inflation jumps to 3.2%",
+      "link": "https://investinglive.com/news/new-zealand-trade-deficit-halves-in-november-but-food-inflation-jumps-to-3-2/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US November pending home sales -0.6% vs -0.1% expected",
-      "link": "https://investinglive.com/news/us-november-pending-home-sales-0-6-vs-0-1-expected/",
+      "title": "AI borrowing boom may be near its peak in 2027, Morgan Stanley debt chief says",
+      "link": "https://investinglive.com/stocks/ai-borrowing-boom-may-be-near-its-peak-in-2027-morgan-stanley-debt-chief-says/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Crude oil futures (February) are trading higher and taking baby steps to the upside. What next?",
-      "link": "https://investinglive.com/commodities/crude-oil-futures-february-are-trading-higher-and-taking-baby-steps-to-the-upside-what-next/",
+      "title": "investingLive Americas market news wrap: Nvidia leads a monster stock market rebound",
+      "link": "https://investinglive.com/news/investinglive-americas-market-news-wrap-nvidia-leads-a-monster-stock-market-rebound/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "ECB's Lagarde: Inflation to remain somewhat above target in 2028",
-      "link": "https://investinglive.com/central-banks/ecb-s-lagarde-inflation-to-remain-somewhat-above-target-in-2028/",
+      "title": "UBS sees two more Fed hikes but says 10-year Treasury yield has probably peaked",
+      "link": "https://investinglive.com/central-banks/ubs-sees-two-more-fed-hikes-but-says-10-year-treasury-yield-has-probably-peaked/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Fed's Goolsbee:  Inflation drivers shifting from supply shocks to demand overheating",
-      "link": "https://investinglive.com/central-banks/fed-s-goolsbee-inflation-drivers-shifting-from-supply-shocks-to-demand-overheating/",
+      "title": "Economic calendar in Asia December 18, 2026 - Bank of Japan rate hike expected",
+      "link": "https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Philadelphia Fed Business Index for December 2.3 vs 12.0 estimate",
-      "link": "https://investinglive.com/news/philadelphia-fed-business-index-for-december-2-3-vs-12-0-estimate/",
+      "title": "US stocks surge in one of the biggest rallies of the year. Nasdaq up 4.1%",
+      "link": "https://investinglive.com/stocks/us-stocks-surge-in-one-of-the-biggest-rallies-of-the-year-nasdaq-up-4-1/",
       "date": "2026-12-17"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US initial claims for the current week 181K vs 195K estimate",
-      "link": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US November import price index +0.8% m/m vs -0.4% expected",
-      "link": "https://investinglive.com/news/us-november-import-price-index-0-8-m-m-vs-0-4-expected/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Canada November PPI -2.9% vs -0.1% expected",
-      "link": "https://investinglive.com/news/canada-november-ppi-2-9-vs-0-1-expected/",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US November housing starts 1.191m vs 1.254m expected",
-      "link": "https://investinglive.com/news/us-november-housing-starts-vs-1-254m-expected/",
+      "title": "Micron beats, adds $36 billion to buyback and sees Q2 margin holding at about 87%",
+      "link": "https://investinglive.com/stocks/micron-beats-adds-36-billion-to-buyback-and-sees-q2-margin-holding-at-about-87/",
       "date": "2026-12-17"
     }
   ]
