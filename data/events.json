@@ -7,12 +7,22 @@
     "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State; 2026-12-23 Personal Income and Outlays",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 0 eventos"
+    "ForexFactory: 4 eventos"
   ],
   "byCurrency": {
     "USD": {
       "date": "2026-12-23",
       "title": "Gross Domestic Product",
+      "forecast": ""
+    },
+    "CAD": {
+      "date": "2026-12-23",
+      "title": "GDP m/m",
+      "forecast": "0.2%"
+    },
+    "JPY": {
+      "date": "2026-12-24",
+      "title": "BOJ Gov Ueda Speaks",
       "forecast": ""
     }
   }
