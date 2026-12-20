@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-19",
+  "asof": "2026-12-20",
   "source": "TradingView — Recommend.MA (tendência) × Recommend.Other (momentum), peso pelo ADX",
   "status": "ok",
   "count": "17/17",
@@ -11,7 +11,7 @@
     "vixVal": 17.4,
     "vixChg1h": -0.85,
     "tf": "1H",
-    "asof": "2026-12-19T22:54:23.646Z"
+    "asof": "2026-12-20T01:46:13.700Z"
   },
   "byAsset": {
     "EURUSD": {
