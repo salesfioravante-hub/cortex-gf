@@ -5,6 +5,27 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "EUR",
+      "source": "BCE",
+      "title": "Philip R. Lane: The December 2026 monetary policy decision",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "date": "2026-12-21"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
@@ -33,13 +54,6 @@
       "date": "2026-12-18"
     },
     {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "ECB wage tracker at 2.7% in 2027",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
-      "date": "2026-12-18"
-    },
-    {
       "cur": "GBP",
       "source": "BoE",
       "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
@@ -49,8 +63,8 @@
     {
       "cur": "JPY",
       "source": "BoJ",
-      "title": "Change in the Guideline for Money Market Operations",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "date": "2026-12-18"
     },
     {
@@ -72,20 +86,6 @@
       "source": "Fed",
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "link": "",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-      "link": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "EUR",
-      "source": "BCE",
-      "title": "Monetary policy decisions",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
       "date": "2026-12-17"
     },
     {
@@ -121,107 +121,107 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "It's Christmas week in markets but will Santa show up on Wall Street?",
-      "link": "https://investinglive.com/education/it-s-christmas-week-in-markets-but-will-santa-show-up-on-wall-street/",
+      "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
+      "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-move-higher-and-the-usd-slips-as-christmas-week-gets/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Asian stocks rallied",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asian-stocks-rallied/",
+      "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Citadel turns bullish on AI for the first time since summer as valuations halve",
-      "link": "https://investinglive.com/stocks/citadel-turns-bullish-on-ai-for-the-first-time-since-summer-as-valuations-halve/",
+      "title": "Nasdaq futures analysis: 3 buy-the-dip levels below VWAP and why prop traders may want to skip the first",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-analysis-3-buy-the-dip-levels-below-vwap-and-why-prop-traders-may-want-to-skip-the-first/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide",
-      "link": "https://investinglive.com/commodities/gold-copper-and-power-3-commodity-calls-from-goldman-s-desk-as-ai-and-the-fed-collide/",
+      "title": "Can the S&P 500 clear one last hurdle just in time for Christmas?",
+      "link": "https://investinglive.com/stocks/can-the-s-p-500-clear-one-last-hurdle-just-in-time-for-christmas/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBA minutes preview: 5 things to watch as the debate turns from hikes to cuts",
-      "link": "https://investinglive.com/central-banks/rba-minutes-preview-5-things-to-watch-as-the-debate-turns-from-hikes-to-cuts/",
+      "title": "UK retail sales slide in December as Christmas cheer fades for retailers",
+      "link": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBA cuts as soon as May? PwC's Lomas drops hike call for a long pause, then easing",
-      "link": "https://investinglive.com/central-banks/rba-cuts-as-soon-as-may-pwc-s-lomas-drops-hike-call-for-a-long-pause-then-easing/",
+      "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027?",
+      "link": "https://investinglive.com/forex/emerging-markets-disappointed-investors-in-2026-could-these-countries-outperform-in-2027/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "BOJ's quarterly hiking path to continue: Goldman sees 1.75% in March, 2% by June",
-      "link": "https://investinglive.com/central-banks/boj-s-quarterly-hiking-path-to-continue-goldman-sees-1-75-in-march-2-by-june/",
+      "title": "Market radar: The three market risks that aren't taking a Christmas break",
+      "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "UBS sees copper at $15,500 by end-2027 as grid and AI demand outpace supply",
-      "link": "https://investinglive.com/commodities/ubs-sees-copper-at-15-500-by-end-2027-as-grid-and-ai-demand-outpace-supply/",
+      "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
+      "link": "https://investinglive.com/forex/bofa-warns-eur-usd-bears-not-to-get-too-greedy-heading-into-2027/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Oil's $30 slide may have gone too far as Goldman sees risks skewed higher into 2027",
-      "link": "https://investinglive.com/commodities/oil-s-30-slide-may-have-gone-too-far-as-goldman-sees-risks-skewed-higher-into-2027/",
+      "title": "I'm bullish on S&P 500 futures, but I wouldn't take this trade. Here's why prop traders and day traders could pay attention",
+      "link": "https://investinglive.com/technical-analysis/i-m-bullish-on-s-p-500-futures-but-i-wouldn-t-take-this-trade-here-s-why-prop-traders-and-day-traders-could-pay-attention/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "China holds lending rates for 19th month, but the overnight rate is now the one to watch",
-      "link": "https://investinglive.com/central-banks/china-holds-lending-rates-for-19th-month-but-the-overnight-rate-is-now-the-one-to-watch/",
+      "title": "European stock market open: Stocks edge higher to kick off Christmas week",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-edge-higher-to-kick-off-christmas-week/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7083 (vs. estimate at 6.7104)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7083-vs-estimate-at-6-7104/",
+      "title": "00x: a trading technology platform built on hundreds of Mac minis and 300,000 backtests a day",
+      "link": "https://investinglive.com/education/00x-a-trading-technology-platform-built-on-hundreds-of-mac-minis-and-300-000-backtests-a-day/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Anthropic joins Nasdaq-100 after doubling in 4 weeks, now above the median target",
-      "link": "https://investinglive.com/stocks/anthropic-joins-nasdaq-100-after-doubling-in-4-weeks-now-above-the-median-target/",
+      "title": "Market outlook for the week of 21st - 25th December",
+      "link": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Australian credit growth hits 8% despite five RBA hikes, as business lending surges",
-      "link": "https://investinglive.com/news/australian-credit-growth-hits-8-despite-five-rba-hikes-as-business-lending-surges/",
+      "title": "Macro pulse: Why is the last mile of the inflation fight the toughest for central banks?",
+      "link": "https://investinglive.com/education/macro-pulse-why-is-the-last-mile-of-the-inflation-fight-the-toughest-for-central-banks/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7104 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7104-reuters-estimate/",
+      "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
+      "link": "https://investinglive.com/commodities/gold-futures-could-fall-another-37-and-santa-s-worried-why-prop-traders-should-worry-about-the-first-3/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "China's stock backstop may get bigger and more open, a state-linked paper hints",
-      "link": "https://investinglive.com/stock-market-update/china-s-stock-backstop-may-get-bigger-and-more-open-a-state-linked-paper-hints/",
-      "date": "2026-12-20"
+      "title": "Gold chart of the day: Buyers struggle to find their Christmas cheer",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-struggle-to-find-their-christmas-cheer/",
+      "date": "2026-12-21"
     }
   ]
 }
