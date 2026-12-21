@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "link": "",
+      "date": "2026-12-21"
+    },
+    {
       "cur": "EUR",
       "source": "BCE",
       "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
@@ -23,6 +30,13 @@
       "source": "BCE",
       "title": "Philip R. Lane: The December 2026 monetary policy decision",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Minutes of the Money Market Committee meeting – December 2026",
+      "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
       "date": "2026-12-21"
     },
     {
@@ -101,23 +115,100 @@
       "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
       "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
-      "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
-      "date": "2026-12-17"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
-      "link": "",
-      "date": "2026-12-11"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff",
+      "link": "https://investinglive.com/stock-market-update/congress-sends-trump-china-chip-curbs-in-331-0-vote-as-he-sets-100-anthracite-coal-tariff/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "RBNZ's Breman says kiwi dollar's 17-year low complicates the inflation fight",
+      "link": "https://investinglive.com/central-banks/rbnz-s-breman-says-kiwi-dollar-s-17-year-low-complicates-the-inflation-fight/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US stocks extend their rebound, but AI chip export restrictions weigh on semiconductor shares",
+      "link": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Economic and event calendar in Asia Tuesday, December 22, 2026 - we hear from the RBA",
+      "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-tuesday-december-22-2026-we-hear-from-the-rba/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage.",
+      "link": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "AUDUSD Technicals: Buyers are making a play above the 200-hour moving average. Can they keep the momentum going?",
+      "link": "https://investinglive.com/technical-analysis/audusd-technicals-buyers-are-making-a-play-above-the-200-hour-moving-average-can-they-keep-the-momentum-going/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks extend the rally to start the holiday-shortened week",
+      "link": "https://investinglive.com/stocks/european-stocks-extend-the-rally-to-start-the-holiday-shortened-week/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nvidia and Alphabet price actions are telling different technical stories.",
+      "link": "https://investinglive.com/stocks/nvidia-and-alphabet-price-actions-are-telling-different-technical-stories/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "USDCAD Technicals: Sellers testing the 200 hour MA with short term bias control at stak",
+      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-sellers-testing-the-200-hour-ma-with-short-term-bias-control-at-stak/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "OpenAI's Skydive is sparking a re-think on AI demand",
+      "link": "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/",
+      "date": "2026-12-21"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold Prop Trading: Gold retests a key floor between $3,613 and $3,630.",
+      "link": "https://investinglive.com/education/gold-prop-trading-gold-retests-a-key-floor-between-3-613-and-3-630/",
+      "date": "2026-12-21"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -130,97 +221,6 @@
       "source": "ForexLive",
       "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
       "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nasdaq futures analysis: 3 buy-the-dip levels below VWAP and why prop traders may want to skip the first",
-      "link": "https://investinglive.com/technical-analysis/nasdaq-futures-analysis-3-buy-the-dip-levels-below-vwap-and-why-prop-traders-may-want-to-skip-the-first/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Can the S&P 500 clear one last hurdle just in time for Christmas?",
-      "link": "https://investinglive.com/stocks/can-the-s-p-500-clear-one-last-hurdle-just-in-time-for-christmas/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "UK retail sales slide in December as Christmas cheer fades for retailers",
-      "link": "https://investinglive.com/news/uk-retail-sales-slide-in-december-as-christmas-cheer-fades-for-retailers/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Emerging markets disappointed investors in 2026. Could these countries outperform in 2027?",
-      "link": "https://investinglive.com/forex/emerging-markets-disappointed-investors-in-2026-could-these-countries-outperform-in-2027/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Market radar: The three market risks that aren't taking a Christmas break",
-      "link": "https://investinglive.com/news/market-radar-the-three-market-risks-that-aren-t-taking-a-christmas-break/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "BofA warns EUR/USD bears not to get too greedy heading into 2027",
-      "link": "https://investinglive.com/forex/bofa-warns-eur-usd-bears-not-to-get-too-greedy-heading-into-2027/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "I'm bullish on S&P 500 futures, but I wouldn't take this trade. Here's why prop traders and day traders could pay attention",
-      "link": "https://investinglive.com/technical-analysis/i-m-bullish-on-s-p-500-futures-but-i-wouldn-t-take-this-trade-here-s-why-prop-traders-and-day-traders-could-pay-attention/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stock market open: Stocks edge higher to kick off Christmas week",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-stocks-edge-higher-to-kick-off-christmas-week/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "00x: a trading technology platform built on hundreds of Mac minis and 300,000 backtests a day",
-      "link": "https://investinglive.com/education/00x-a-trading-technology-platform-built-on-hundreds-of-mac-minis-and-300-000-backtests-a-day/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Market outlook for the week of 21st - 25th December",
-      "link": "https://investinglive.com/forex/market-outlook-for-the-week-of-21st-25th-december/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Macro pulse: Why is the last mile of the inflation fight the toughest for central banks?",
-      "link": "https://investinglive.com/education/macro-pulse-why-is-the-last-mile-of-the-inflation-fight-the-toughest-for-central-banks/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold futures could fall another $37 and Santa's worried. Why prop traders should worry about the first $3",
-      "link": "https://investinglive.com/commodities/gold-futures-could-fall-another-37-and-santa-s-worried-why-prop-traders-should-worry-about-the-first-3/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: Buyers struggle to find their Christmas cheer",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-struggle-to-find-their-christmas-cheer/",
       "date": "2026-12-21"
     }
   ]
