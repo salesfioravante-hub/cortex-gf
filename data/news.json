@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-22",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Bank of Japan Accounts (December 20)",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "date": "2026-12-22"
+    },
     {
       "cur": "USD",
       "source": "Fed",
@@ -75,13 +82,6 @@
       "date": "2026-12-18"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-      "date": "2026-12-18"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Congress sends Trump China chip curbs in 331-0 vote as he sets 100% anthracite coal tariff",
-      "link": "https://investinglive.com/stock-market-update/congress-sends-trump-china-chip-curbs-in-331-0-vote-as-he-sets-100-anthracite-coal-tariff/",
+      "title": "Rate hikes hit Australian households harder than global peers, Goldman Sachs estimates",
+      "link": "https://investinglive.com/central-banks/rate-hikes-hit-australian-households-harder-than-global-peers-goldman-sachs-estimates/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
+      "link": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
+      "link": "https://investinglive.com/central-banks/ecb-could-raise-rates-again-as-soon-as-march-says-goldman-sachs-asset-management/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year",
+      "link": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7026)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7026/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "BOJ may have two rate hikes left before politics gets in the way, Reuters says",
+      "link": "https://investinglive.com/central-banks/boj-may-have-two-rate-hikes-left-before-politics-gets-in-the-way-reuters-says/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Strategy raised $630 million selling MSTR shares, but only 11% went into bitcoin",
+      "link": "https://investinglive.com/cryptocurrency/strategy-raised-630-million-selling-mstr-shares-but-only-11-went-into-bitcoin/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "RBA minutes keep hikes and cuts in play for 2027, cooling hopes of early easing",
+      "link": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7026– Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7026-reuters-estimate/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US chip bill puts ASML in the firing line: four ways China could hit back",
+      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "S&P 500 futures trade ideas today: How one small change cut my planned risk by 47%",
+      "link": "https://investinglive.com/technical-analysis/s-p-500-futures-trade-ideas-today-how-one-small-change-cut-my-planned-risk-by-47/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
+      "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "investingLive Americas FX news wrap 21 Dec: It's a Wrap: Stocks climb, but chip stocks struggle",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-21-dec-it-s-a-wrap-stocks-climb-but-chip-stocks-struggle/",
+      "title": "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates",
+      "link": "https://investinglive.com/commodities/rbc-rejects-2027-oil-glut-story-warning-brent-could-reach-120-if-gulf-war-escalates/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "RBNZ's Breman says kiwi dollar's 17-year low complicates the inflation fight",
-      "link": "https://investinglive.com/central-banks/rbnz-s-breman-says-kiwi-dollar-s-17-year-low-complicates-the-inflation-fight/",
+      "title": "Christmas and New Year futures trading hours: when ES, oil, gold and FX close",
+      "link": "https://investinglive.com/education/christmas-and-new-year-futures-trading-hours-when-es-oil-gold-and-fx-close/",
       "date": "2026-12-21"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US stocks extend their rebound, but AI chip export restrictions weigh on semiconductor shares",
-      "link": "https://investinglive.com/stocks/us-stocks-extend-their-rebound-but-ai-chip-export-restrictions-weigh-on-semiconductor-shares/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Economic and event calendar in Asia Tuesday, December 22, 2026 - we hear from the RBA",
-      "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-tuesday-december-22-2026-we-hear-from-the-rba/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Crude oil settles higher at $81.67. Buyers maintain the technical advantage.",
-      "link": "https://investinglive.com/commodities/crude-oil-settles-higher-at-81-67-buyers-maintain-the-technical-advantage/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Bitcoin technicals: Weekend rally fails as sellers take back control below the 100 and 200-hour MAs",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-technicals-weekend-rally-fails-as-sellers-take-back-control-below-the-100-and-200-hour-mas/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "AUDUSD Technicals: Buyers are making a play above the 200-hour moving average. Can they keep the momentum going?",
-      "link": "https://investinglive.com/technical-analysis/audusd-technicals-buyers-are-making-a-play-above-the-200-hour-moving-average-can-they-keep-the-momentum-going/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stocks extend the rally to start the holiday-shortened week",
-      "link": "https://investinglive.com/stocks/european-stocks-extend-the-rally-to-start-the-holiday-shortened-week/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nvidia and Alphabet price actions are telling different technical stories.",
-      "link": "https://investinglive.com/stocks/nvidia-and-alphabet-price-actions-are-telling-different-technical-stories/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "USDCAD Technicals: Sellers testing the 200 hour MA with short term bias control at stak",
-      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-sellers-testing-the-200-hour-ma-with-short-term-bias-control-at-stak/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "OpenAI's Skydive is sparking a re-think on AI demand",
-      "link": "https://investinglive.com/news/openai-s-skydive-is-sparking-a-re-think-on-ai-demand/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold Prop Trading: Gold retests a key floor between $3,613 and $3,630.",
-      "link": "https://investinglive.com/education/gold-prop-trading-gold-retests-a-key-floor-between-3-613-and-3-630/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "NA Morning Kickstart: Stocks move higher and the USD slips as Christmas week gets",
-      "link": "https://investinglive.com/technical-analysis/na-morning-kickstart-stocks-move-higher-and-the-usd-slips-as-christmas-week-gets/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive European session wrap: Stocks build on rebound as dollar slips to start Christmas week",
-      "link": "https://investinglive.com/news/investinglive-european-session-wrap-stocks-build-on-rebound-as-dollar-slips-to-start-christmas-week/",
+      "title": "Barclays doubts the 2027 oil glut and sees upside risk to its $88 Brent forecast",
+      "link": "https://investinglive.com/commodities/barclays-doubts-the-2027-oil-glut-and-sees-upside-risk-to-its-88-brent-forecast/",
       "date": "2026-12-21"
     }
   ]
