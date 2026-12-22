@@ -7,6 +7,20 @@
     {
       "cur": "JPY",
       "source": "BoJ",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Indicators for Core CPI",
+      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
       "title": "Bank of Japan Accounts (December 20)",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "date": "2026-12-22"
@@ -52,20 +66,6 @@
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
       "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "date": "2026-12-21"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Statistics on Securities Financing Transactions in Japan",
-      "link": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
-      "date": "2026-12-20"
     },
     {
       "cur": "EUR",
@@ -121,6 +121,90 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "Market playbook: What traders need to know about year-end window dressing",
+      "link": "https://investinglive.com/education/market-playbook-what-traders-need-to-know-about-year-end-window-dressing/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold futures analysis today: Why a bearish market could still trap prop traders near $3,605",
+      "link": "https://investinglive.com/commodities/gold-futures-analysis-today-why-a-bearish-market-could-still-trap-prop-traders-near-3-605/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stock market open: Guileful gains in Europe as US futures come under pressure",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-guileful-gains-in-europe-as-us-futures-come-under-pressure/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold chart of the day: Is $3,500 calling again as buyers lose their grip?",
+      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-is-3-500-calling-again-as-buyers-lose-their-grip/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "UK Q3 GDP revised lower but services resilience keeps growth on track",
+      "link": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
+      "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX option expiries for 22 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-22-december-10am-new-york-cut/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "UK GDP the only item on the menu today as European markets wind down for Christmas",
+      "link": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The \"just one more trade\" trap in prop trading",
+      "link": "https://investinglive.com/education/the-just-one-more-trade-trap-in-prop-trading/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Asia-Pacific market news: Korean chip shares slide",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitmax jumps 30% on plan to sell all its bitcoin and buy a fuel cell business",
+      "link": "https://investinglive.com/cryptocurrency/bitmax-jumps-30-on-plan-to-sell-all-its-bitcoin-and-buy-a-fuel-cell-business/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "UBS: you can be right about AI in 2027 and still own the wrong stocks",
+      "link": "https://investinglive.com/stocks/ubs-you-can-be-right-about-ai-in-2027-and-still-own-the-wrong-stocks/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "Rate hikes hit Australian households harder than global peers, Goldman Sachs estimates",
       "link": "https://investinglive.com/central-banks/rate-hikes-hit-australian-households-harder-than-global-peers-goldman-sachs-estimates/",
       "date": "2026-12-22"
@@ -138,90 +222,6 @@
       "title": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
       "link": "https://investinglive.com/central-banks/ecb-could-raise-rates-again-as-soon-as-march-says-goldman-sachs-asset-management/",
       "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold price forecasts for 2027: big banks see $4,500 to $5,000 by the end of the year",
-      "link": "https://investinglive.com/commodities/gold-price-forecasts-for-2027-big-banks-see-4-500-to-5-000-by-the-end-of-the-year/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7060 (vs. estimate at 6.7026)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7060-vs-estimate-at-6-7026/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "BOJ may have two rate hikes left before politics gets in the way, Reuters says",
-      "link": "https://investinglive.com/central-banks/boj-may-have-two-rate-hikes-left-before-politics-gets-in-the-way-reuters-says/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Strategy raised $630 million selling MSTR shares, but only 11% went into bitcoin",
-      "link": "https://investinglive.com/cryptocurrency/strategy-raised-630-million-selling-mstr-shares-but-only-11-went-into-bitcoin/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "RBA minutes keep hikes and cuts in play for 2027, cooling hopes of early easing",
-      "link": "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7026– Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7026-reuters-estimate/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US chip bill puts ASML in the firing line: four ways China could hit back",
-      "link": "https://investinglive.com/news/us-chip-bill-puts-asml-in-the-firing-line-four-ways-china-could-hit-back/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "S&P 500 futures trade ideas today: How one small change cut my planned risk by 47%",
-      "link": "https://investinglive.com/technical-analysis/s-p-500-futures-trade-ideas-today-how-one-small-change-cut-my-planned-risk-by-47/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Iran says it fired missiles at US Patriot site in Kuwait, raising oil supply risks",
-      "link": "https://investinglive.com/commodities/iran-says-it-fired-missiles-at-us-patriot-site-in-kuwait-raising-oil-supply-risks/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "RBC rejects 2027 oil glut story, warning Brent could reach $120 if Gulf war escalates",
-      "link": "https://investinglive.com/commodities/rbc-rejects-2027-oil-glut-story-warning-brent-could-reach-120-if-gulf-war-escalates/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Christmas and New Year futures trading hours: when ES, oil, gold and FX close",
-      "link": "https://investinglive.com/education/christmas-and-new-year-futures-trading-hours-when-es-oil-gold-and-fx-close/",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Barclays doubts the 2027 oil glut and sees upside risk to its $88 Brent forecast",
-      "link": "https://investinglive.com/commodities/barclays-doubts-the-2027-oil-glut-and-sees-upside-risk-to-its-88-brent-forecast/",
-      "date": "2026-12-21"
     }
   ]
 }
