@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Bank of England statement: Persia International Bank Plc",
+      "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
+      "date": "2026-12-22"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
@@ -108,16 +115,86 @@
       "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
       "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "link": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "date": "2026-12-17"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
+      "link": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
+      "link": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks close higher as AI and chip stocks move lower in the US",
+      "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "USDCAD Technicals: Sellers break below channel support but stretches to another key downside target",
+      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-sellers-break-below-channel-support-but-stretches-to-another-key-downside-target/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nvidia shares fall as Congress tightens chip export controls. Key technical support is holding for now",
+      "link": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Richmond Fed December composite Index +4 vs +3 prior",
+      "link": "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US December consumer confidence 92.2 vs 102.0 expected",
+      "link": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold technicals: Sellers break below the floor. December low is the next key barometer.",
+      "link": "https://investinglive.com/commodities/gold-technicals-sellers-break-below-the-floor-december-low-is-the-next-key-barometer/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
+      "link": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
+      "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/",
+      "date": "2026-12-22"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -144,83 +221,6 @@
       "source": "ForexLive",
       "title": "Gold chart of the day: Is $3,500 calling again as buyers lose their grip?",
       "link": "https://investinglive.com/commodities/gold-chart-of-the-day-is-3-500-calling-again-as-buyers-lose-their-grip/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "UK Q3 GDP revised lower but services resilience keeps growth on track",
-      "link": "https://investinglive.com/news/uk-q3-gdp-revised-lower-but-services-resilience-keeps-growth-on-track/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Intel eyes a major breakthrough in China's AI chip market as Nvidia stumbles",
-      "link": "https://investinglive.com/news/intel-eyes-a-major-breakthrough-in-china-s-ai-chip-market-as-nvidia-stumbles/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX option expiries for 22 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-22-december-10am-new-york-cut/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "UK GDP the only item on the menu today as European markets wind down for Christmas",
-      "link": "https://investinglive.com/news/uk-gdp-the-only-item-on-the-menu-today-as-european-markets-wind-down-for-christmas/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "The \"just one more trade\" trap in prop trading",
-      "link": "https://investinglive.com/education/the-just-one-more-trade-trap-in-prop-trading/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Korean chip shares slide",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-korean-chip-shares-slide/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Bitmax jumps 30% on plan to sell all its bitcoin and buy a fuel cell business",
-      "link": "https://investinglive.com/cryptocurrency/bitmax-jumps-30-on-plan-to-sell-all-its-bitcoin-and-buy-a-fuel-cell-business/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "UBS: you can be right about AI in 2027 and still own the wrong stocks",
-      "link": "https://investinglive.com/stocks/ubs-you-can-be-right-about-ai-in-2027-and-still-own-the-wrong-stocks/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Rate hikes hit Australian households harder than global peers, Goldman Sachs estimates",
-      "link": "https://investinglive.com/central-banks/rate-hikes-hit-australian-households-harder-than-global-peers-goldman-sachs-estimates/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "South Korea lifts 2027 growth forecast to 3.9% on AI chip boom, targets inequality",
-      "link": "https://investinglive.com/news/south-korea-lifts-2027-growth-forecast-to-3-9-on-ai-chip-boom-targets-inequality/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
-      "link": "https://investinglive.com/central-banks/ecb-could-raise-rates-again-as-soon-as-march-says-goldman-sachs-asset-management/",
       "date": "2026-12-22"
     }
   ]
