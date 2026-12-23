@@ -7,6 +7,13 @@
     {
       "cur": "GBP",
       "source": "BoE",
+      "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
+      "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "GBP",
+      "source": "BoE",
       "title": "Bank of England statement: Persia International Bank Plc",
       "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
       "date": "2026-12-22"
@@ -108,119 +115,112 @@
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
       "link": "",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
-      "date": "2026-12-17"
     }
   ],
   "ticker": [
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "US November core PCE price index 3.4% y/y vs 3.4% expected",
+      "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Canada October GDP +0.2% vs +0.2% expected",
+      "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+      "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US Initial jobless claims 181K vs 190K estimate",
+      "link": "https://investinglive.com/news/us-initial-jobless-claims-190k-vs-190k-estimate/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Morning Kickstart: USD strengthens as stocks rebound ahead of a holiday-week data dump",
+      "link": "https://investinglive.com/technical-analysis/morning-kickstart-usd-strengthens-as-stocks-rebound-ahead-of-a-holiday-week-data-dump/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive European session wrap: All eyes on the final US inflation test before Christmas",
+      "link": "https://investinglive.com/news/investinglive-european-session-wrap-all-eyes-on-the-final-us-inflation-test-before-christmas/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX chart of the day: How long can USD/JPY buyers keep tempting fate near 162?",
+      "link": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-how-long-can-usd-jpy-buyers-keep-tempting-fate-near-162/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China weighs rare earth export curbs as US-China chip war threatens to escalate",
+      "link": "https://investinglive.com/news/china-weighs-rare-earth-export-curbs-as-us-china-chip-war-threatens-to-escalate/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "How 2026 changed the markets: a year in review by Elev8 broker",
+      "link": "https://investinglive.com/education/how-2026-changed-the-markets-a-year-in-review-by-elev8-broker/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stock market open: A little more Christmas cheer for European equities",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-a-little-more-christmas-cheer-for-european-equities/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Spain Q3 GDP revised higher as economy continues to outpace the euro area",
+      "link": "https://investinglive.com/news/spain-q3-gdp-revised-higher-as-economy-continues-to-outpace-the-euro-area/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Oil chart of the day: WTI crude gets a Christmas lift but can buyers make it stick?",
+      "link": "https://investinglive.com/commodities/oil-chart-of-the-day-wti-crude-gets-a-christmas-lift-but-can-buyers-make-it-stick/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "German import prices ease in November but underlying price pressures remain sticky",
+      "link": "https://investinglive.com/news/german-import-prices-ease-in-november-but-underlying-price-pressures-remain-sticky/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX option expiries for 23 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-23-december-10am-new-york-cut/",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "Silver chart of the day: A break below $40 could spell trouble for gold too",
       "link": "https://investinglive.com/commodities/silver-chart-of-the-day-a-break-below-40-could-spell-trouble-for-gold-too/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US PCE inflation is the final data hurdle before markets call it a year",
-      "link": "https://investinglive.com/news/us-pce-inflation-is-the-final-data-hurdle-before-markets-call-it-a-year/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "S&P 500 futures analysis today: Sellers are losing momentum, but can buyers regain control?",
-      "link": "https://investinglive.com/technical-analysis/s-p-500-futures-analysis-today-sellers-are-losing-momentum-but-can-buyers-regain-control/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Trump eases Iran and chip fears",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-trump-eases-iran-and-chip-fears/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "World Liberty wallet report puts token-sale fine print under scrutiny",
-      "link": "https://investinglive.com/education/world-liberty-wallet-report-puts-token-sale-fine-print-under-scrutiny/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nvidia wants to be a landlord: why Huang's plan to rent out AI chips matters",
-      "link": "https://investinglive.com/stocks/nvidia-wants-to-be-a-landlord-why-huang-s-plan-to-rent-out-ai-chips-matters/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Japan finds 3.5 trillion yen down the back of the sofa, but may have to put it back",
-      "link": "https://investinglive.com/news/japan-finds-3-5-trillion-yen-down-the-back-of-the-sofa-but-may-have-to-put-it-back/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-      "link": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Hormuz oil flows look weak, but Gulf exports are holding up, Goldman Sachs data shows",
-      "link": "https://investinglive.com/commodities/hormuz-oil-flows-look-weak-but-gulf-exports-are-holding-up-goldman-sachs-data-shows/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Intel's $20 billion China AI chip opening comes with three locks on it",
-      "link": "https://investinglive.com/stocks/intel-s-20-billion-china-ai-chip-opening-comes-with-three-locks-on-it/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY mid-point today at 6.7081 (vs. estimate at 6.7071)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-mid-point-today-at-6-7081-vs-estimate-at-6-7071/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "BOJ rate hikes won't stop at 1.75%, says Daiwa: March next, then 2%",
-      "link": "https://investinglive.com/central-banks/boj-rate-hikes-won-t-stop-at-1-75-says-daiwa-march-next-then-2/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Dollar looks more than 4% too expensive against the euro and pound, MUFG model shows",
-      "link": "https://investinglive.com/forex/dollar-looks-more-than-4-too-expensive-against-the-euro-and-pound-mufg-model-shows/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7071 – Reuters estimate",
-      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7071-reuters-estimate/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold could turn months before the Fed does: TD Securities' path to $5,000 in 2027",
-      "link": "https://investinglive.com/commodities/gold-could-turn-months-before-the-fed-does-td-securities-path-to-5-000-in-2027/",
       "date": "2026-12-23"
     }
   ]
