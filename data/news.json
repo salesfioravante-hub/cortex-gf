@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-22",
+  "asof": "2026-12-23",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -14,6 +14,20 @@
     {
       "cur": "JPY",
       "source": "BoJ",
+      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
+      "link": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "date": "2026-12-22"
@@ -23,13 +37,6 @@
       "source": "BoJ",
       "title": "Indicators for Core CPI",
       "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Bank of Japan Accounts (December 20)",
-      "link": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "date": "2026-12-22"
     },
     {
@@ -65,13 +72,6 @@
       "source": "BoE",
       "title": "Minutes of the Money Market Committee meeting – December 2026",
       "link": "https://www.bankofengland.co.uk/minutes/2026/money-markets-committee-minutes-december-2026",
-      "date": "2026-12-21"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "link": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "date": "2026-12-21"
     },
     {
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "BOJ minutes: board united on more rate hikes in October, but split on how fast to go",
+      "link": "https://investinglive.com/central-banks/boj-minutes-board-united-on-more-rate-hikes-in-october-but-split-on-how-fast-to-go/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Why is Bitcoin rising today? Inside the $4,000 rally ahead of a $12 billion options expiry",
+      "link": "https://investinglive.com/cryptocurrency/why-is-bitcoin-rising-today-inside-the-4-000-rally-ahead-of-a-12-billion-options-expiry/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China chip group urges sanctions over US export bill, then removes its statement",
+      "link": "https://investinglive.com/stocks/china-chip-group-urges-sanctions-over-us-export-bill-then-removes-its-statement/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin tops $48,000 after AI quantum notes, but the threat has not been fixed",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-tops-48-000-after-ai-quantum-notes-but-the-threat-has-not-been-fixed/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Is AI making markets more fragile? UBS thinks so, but the evidence is mixed",
+      "link": "https://investinglive.com/education/is-ai-making-markets-more-fragile-ubs-thinks-so-but-the-evidence-is-mixed/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bank of England could still raise rates in February, Goldman Sachs Asset Management says",
+      "link": "https://investinglive.com/central-banks/bank-of-england-could-still-raise-rates-in-february-goldman-sachs-asset-management-says/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Private survey of oil inventories shows a headline crude oil build vs. small draw expected",
+      "link": "https://investinglive.com/commodities/private-survey-of-oil-inventories-shows-a-headline-crude-oil-build-vs-small-draw-expected/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Americas FX news wrap 22 Dec: It's a Wrap: AI stocks slide as Bitcoin and oil surge",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-22-dec-it-s-a-wrap-ai-stocks-slide-as-bitcoin-and-oil-surge/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "ICYMI: S&P cuts Nvidia's credit rating, why it matters for $118 billion of AI guarantees",
+      "link": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US stocks fall as AI and chip stocks take another hit",
+      "link": "https://investinglive.com/stocks/us-stocks-fall-as-ai-and-chip-stocks-take-another-hit/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "BOJ minutes preview: three clues on how soon Japan's next rate hike could come",
+      "link": "https://investinglive.com/central-banks/boj-minutes-preview-three-clues-on-how-soon-japan-s-next-rate-hike-could-come/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "AUDUSD buyers make a play above 0.6500. Can the momentum continue?",
+      "link": "https://investinglive.com/technical-analysis/audusd-buyers-make-a-play-above-0-6500-can-the-momentum-continue/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Crude oil surges 2.9% to its highest level since December 3",
+      "link": "https://investinglive.com/commodities/crude-oil-surges-2-7-to-its-highest-level-since-december-3/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The US is paying for the AI boom. Two emerging markets own the bust",
+      "link": "https://investinglive.com/stocks/the-us-is-paying-for-the-ai-boom-two-emerging-markets-own-the-bust/",
+      "date": "2026-12-22"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "The US treasury auctions of $13B of 20 year bonds at a high yield of 5.440%",
       "link": "https://investinglive.com/news/the-us-treasury-auctions-of-13b-of-20-year-bonds-at-a-high-yield-of-5-440/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nvidia downgraded to AA- by S&P Global Ratings. Outlook negative.",
-      "link": "https://investinglive.com/news/nvidia-downgraded-to-aa-by-s-p-global-ratings-outlook-negative/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stocks close higher as AI and chip stocks move lower in the US",
-      "link": "https://investinglive.com/stocks/european-stocks-close-higher-as-ai-and-chip-stocks-move-lower-in-the-us/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "USDCAD Technicals: Sellers break below channel support but stretches to another key downside target",
-      "link": "https://investinglive.com/technical-analysis/usdcad-technicals-sellers-break-below-channel-support-but-stretches-to-another-key-downside-target/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nvidia shares fall as Congress tightens chip export controls. Key technical support is holding for now",
-      "link": "https://investinglive.com/education/nvidia-shares-fall-as-congress-tightens-chip-export-controls-key-technical-support-is-holding-for-now/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Richmond Fed December composite Index +4 vs +3 prior",
-      "link": "https://investinglive.com/news/richmond-fed-december-composite-index-vs-3-prior/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US December consumer confidence 92.2 vs 102.0 expected",
-      "link": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold technicals: Sellers break below the floor. December low is the next key barometer.",
-      "link": "https://investinglive.com/commodities/gold-technicals-sellers-break-below-the-floor-december-low-is-the-next-key-barometer/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US holiday sales up 5.7% in Mastercard data, the best since 2022",
-      "link": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Morning Kickstart: Nasdaq futures tumble as Congress passes tighter chip export controls",
-      "link": "https://investinglive.com/technical-analysis/morning-kickstart-nasdaq-futures-tumble-as-congress-passes-tighter-chip-export-controls/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Oil prices jump as Houthis attack Saudi energy and Iran renews shipping attacks",
-      "link": "https://investinglive.com/commodities/oil-prices-jump-as-houthis-attack-saudi-energy-and-iran-renews-shipping-attacks/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Market playbook: What traders need to know about year-end window dressing",
-      "link": "https://investinglive.com/education/market-playbook-what-traders-need-to-know-about-year-end-window-dressing/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold futures analysis today: Why a bearish market could still trap prop traders near $3,605",
-      "link": "https://investinglive.com/commodities/gold-futures-analysis-today-why-a-bearish-market-could-still-trap-prop-traders-near-3-605/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stock market open: Guileful gains in Europe as US futures come under pressure",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-guileful-gains-in-europe-as-us-futures-come-under-pressure/",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: Is $3,500 calling again as buyers lose their grip?",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-is-3-500-calling-again-as-buyers-lose-their-grip/",
       "date": "2026-12-22"
     }
   ]
