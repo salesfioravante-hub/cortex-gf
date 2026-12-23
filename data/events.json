@@ -4,7 +4,7 @@
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Personal Income and Outlays; 2026-12-23 Gross Domestic Product by State",
+    "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State; 2026-12-23 Personal Income and Outlays",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
     "ForexFactory: 4 eventos"
