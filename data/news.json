@@ -15,14 +15,14 @@
       "cur": "JPY",
       "source": "BoJ",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "date": "2026-12-24"
     },
     {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "link": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "date": "2026-12-24"
     },
     {
@@ -36,7 +36,7 @@
       "cur": "JPY",
       "source": "BoJ",
       "title": "Services Producer Price Index (Nov.)",
-      "link": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "date": "2026-12-23"
     },
     {
@@ -50,7 +50,7 @@
       "cur": "JPY",
       "source": "BoJ",
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "date": "2026-12-22"
     },
     {
@@ -118,6 +118,34 @@
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
+      "link": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US stocks close higher as the Santa Claus rally gets off to a positive start",
+      "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-the-santa-claus-rally-gets-off-to-a-positive-start/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
+      "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Santa Claus rally gets off to a running start, but key technical hurdles remain",
+      "link": "https://investinglive.com/stocks/santa-claus-rally-gets-off-to-a-running-start-but-key-technical-hurdles-remain/",
+      "date": "2026-12-24"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -193,34 +221,6 @@
       "source": "ForexLive",
       "title": "Gold chart of the day: Buyers stir the pot but how much can we trust a bounce on Christmas Eve?",
       "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-stir-the-pot-but-how-much-can-we-trust-a-bounce-on-christmas-eve/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Three things every prop trader should review before starting a new trading year",
-      "link": "https://investinglive.com/education/three-things-every-prop-trader-should-review-before-starting-a-new-trading-year/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX option expiries for 24 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-24-december-10am-new-york-cut/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Connecting the dots: Why Bitcoin can't keep up with the rally in tech stocks",
-      "link": "https://investinglive.com/education/connecting-the-dots-why-bitcoin-can-t-keep-up-with-the-rally-in-tech-stocks/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "BOJ Gov. Ueda says AI is now a key factor in how fast the BOJ raises rates",
-      "link": "https://investinglive.com/central-banks/boj-gov-ueda-says-ai-is-now-a-key-factor-in-how-fast-the-boj-raises-rates/",
       "date": "2026-12-24"
     }
   ]
