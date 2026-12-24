@@ -1,25 +1,15 @@
 {
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
   "status": "ok",
   "provider": "multi",
   "notes": [
-    "FRED: 4 releases (EUA) — 2026-12-23 Gross Domestic Product; 2026-12-23 Gross Domestic Product by Industry; 2026-12-23 Gross Domestic Product by State; 2026-12-23 Personal Income and Outlays",
+    "FRED: 0 releases (EUA)",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 4 eventos"
+    "ForexFactory: 1 eventos"
   ],
   "byCurrency": {
-    "USD": {
-      "date": "2026-12-23",
-      "title": "Gross Domestic Product",
-      "forecast": ""
-    },
-    "CAD": {
-      "date": "2026-12-23",
-      "title": "GDP m/m",
-      "forecast": "0.2%"
-    },
     "JPY": {
       "date": "2026-12-24",
       "title": "BOJ Gov Ueda Speaks",

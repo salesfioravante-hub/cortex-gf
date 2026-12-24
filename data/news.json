@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-23",
+  "asof": "2026-12-24",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -9,6 +9,13 @@
       "source": "BoE",
       "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
       "link": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
+      "date": "2026-12-23"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Services Producer Price Index (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "date": "2026-12-23"
     },
     {
@@ -37,13 +44,6 @@
       "source": "BoJ",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
       "link": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Indicators for Core CPI",
-      "link": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "date": "2026-12-22"
     },
     {
@@ -121,106 +121,106 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Crude oil settles down 3.62%. Sellers regain the upper hand below the 100-hour MA.",
-      "link": "https://investinglive.com/commodities/crude-oil-settles-down-3-62-sellers-regain-the-upper-hand-below-the-100-hour-ma/",
+      "title": "China makes 94% of the world's strongest magnets, and it could cut the US off",
+      "link": "https://investinglive.com/stocks/china-makes-94-of-the-world-s-strongest-magnets-and-it-could-cut-the-us-off/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.7036 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-7036-reuters-estimate/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "No, SK Hynix isn't spending $10 billion on chip plants. It's putting it in a fund",
+      "link": "https://investinglive.com/stocks/no-sk-hynix-isn-t-spending-10-billion-on-chip-plants-it-s-putting-it-in-a-fund/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan services PPI misses at 3.7%, but blame shipping: labour-heavy prices ticked up",
+      "link": "https://investinglive.com/news/japan-services-ppi-misses-at-3-7-but-blame-shipping-labour-heavy-prices-ticked-up/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
-      "link": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
+      "title": "Gold futures closed above $3,631 twice. What did swing traders gain by waiting?",
+      "link": "https://investinglive.com/commodities/gold-futures-closed-above-3-631-twice-what-did-swing-traders-gain-by-waiting/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75%",
-      "link": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
+      "title": "Gold recovers after US inflation dip, and major banks see $4,500 to $5,000 by late 2027",
+      "link": "https://investinglive.com/commodities/gold-recovers-after-us-inflation-dip-and-major-banks-see-4-500-to-5-000-by-late-2027/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Deutsche Bank's 2027 outlook: Get ready for a year of \"narrative contagion\"",
-      "link": "https://investinglive.com/stocks/deutsche-bank-s-2027-outlook-get-ready-for-a-year-of-narrative-contagion/",
+      "title": "Has US core inflation peaked? November's 0.2% rise was a rounding error away from 0.3%",
+      "link": "https://investinglive.com/central-banks/has-us-core-inflation-peaked-november-s-0-2-rise-was-a-rounding-error-away-from-0-3/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US Treasury sells $24 billion of 5-year TIPS at a high yield of 2.712%",
-      "link": "https://investinglive.com/news/us-treasury-sells-24-billion-of-5-year-tips-at-a-high-yield-of-2-712/",
+      "title": "Japan turns to its savers: retail bond sales seen at 15.5 trillion yen, 2.6 times target",
+      "link": "https://investinglive.com/stocks/japan-turns-to-its-savers-retail-bond-sales-seen-at-15-5-trillion-yen-2-6-times-target/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "European stocks rally ahead of Christmas. Crude oil gives back yesterday's gains",
-      "link": "https://investinglive.com/stocks/european-stocks-rally-ahead-of-christmas-crude-oil-gives-back-yesterday-s-gains/",
+      "title": "US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+      "link": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Nasdaq 100 moves higher. Can buyers reclaim the key 27,734 swing level?",
-      "link": "https://investinglive.com/stocks/nasdaq-100-moves-higher-can-buyers-reclaim-the-key-27-734-swing-level/",
+      "title": "Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
+      "link": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "EURUSD tests its lowest levels since March 2025. Sellers remain in control.",
-      "link": "https://investinglive.com/education/eurusd-tests-its-lowest-levels-since-march-2025-sellers-remain-in-control/",
+      "title": "Altman says OpenAI has slowed its AI progress, wants US agency to cap how smart AI gets",
+      "link": "https://investinglive.com/stocks/altman-says-openai-has-slowed-its-ai-progress-wants-us-agency-to-cap-how-smart-ai-gets/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "USDCHF climbs back above key hourly MAs",
-      "link": "https://investinglive.com/education/usdchf-climbs-back-above-key-hourly-mas/",
+      "title": "investingLive Americas FX news wrap 23 Dec: It's a Wrap: PCE inflation remains elevated, but AI stocks rebound ahead of Christmas",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "US November new home sales 562K vs 650K expected",
-      "link": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+      "title": "US stocks close higher as AI shares rebound, but the rally lacks fireworks",
+      "link": "https://investinglive.com/stocks/us-stocks-close-higher-as-ai-shares-rebound-but-the-rally-lacks-fireworks/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "Bitcoin retraces yesterday's gains. Can buyers hold the break points?",
-      "link": "https://investinglive.com/cryptocurrency/bitcoin-retraces-yesterday-s-gains-can-buyers-hold-the-break-points/",
+      "title": "Economic and event calendar in Asia Thursday, December 24, 2026: BOJ Gov Ueda speaks",
+      "link": "https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/",
       "date": "2026-12-23"
     },
     {
       "cur": "MKT",
       "source": "ForexLive",
-      "title": "My Christmas gold price analysis for swing traders: Why $3,631 could be the turning point (video)",
-      "link": "https://investinglive.com/commodities/2-my-christmas-gold-price-analysis-for-swing-traders-why-3-631-could-be-the-turning-point-video/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US November core PCE price index 3.4% y/y vs 3.4% expected",
-      "link": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Canada October GDP +0.2% vs +0.2% expected",
-      "link": "https://investinglive.com/news/canada-october-gdp-0-2-vs-0-2-expected/",
-      "date": "2026-12-23"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US Durable Goods for the month of November -1.6% vs -0.6% estimate",
-      "link": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+      "title": "Gold reverses higher after testing December lows. Can buyers reclaim the former floor?",
+      "link": "https://investinglive.com/commodities/gold-reverses-higher-after-testing-december-lows-can-buyers-reclaim-the-former-floor/",
       "date": "2026-12-23"
     }
   ]
