@@ -1,5 +1,5 @@
 {
-  "asof": "2026-12-24",
+  "asof": "2026-12-25",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -121,6 +121,34 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/",
+      "date": "2026-12-25"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Tokyo core inflation tops 3% in December but falls just short of forecast",
+      "link": "https://investinglive.com/central-banks/tokyo-core-inflation-tops-3-in-december-but-falls-just-short-of-forecast/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Hedge funds slash AI bets: chip exposure has halved from its 2026 peak",
+      "link": "https://investinglive.com/stocks/hedge-funds-slash-ai-bets-chip-exposure-has-halved-from-its-2026-peak/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan is open on 25 December 2026, Tokyo CPI data is due",
+      "link": "https://investinglive.com/central-banks/japan-is-open-on-25-december-2026-tokyo-cpi-data-is-due/",
+      "date": "2026-12-24"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
       "link": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/",
       "date": "2026-12-24"
@@ -193,34 +221,6 @@
       "source": "ForexLive",
       "title": "Heads up: Which markets are closed over the Christmas holidays?",
       "link": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent",
-      "link": "https://investinglive.com/commodities/oil-price-forecast-for-christmas-eve-wti-sellers-push-harder-but-gain-just-one-cent/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Market playbook: When doing nothing is actually a trading strategy",
-      "link": "https://investinglive.com/education/market-playbook-when-doing-nothing-is-actually-a-trading-strategy/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Why didn’t Micron move with the trend?",
-      "link": "https://investinglive.com/education/why-didn-t-micron-move-with-the-trend/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: Buyers stir the pot but how much can we trust a bounce on Christmas Eve?",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-buyers-stir-the-pot-but-how-much-can-we-trust-a-bounce-on-christmas-eve/",
       "date": "2026-12-24"
     }
   ]

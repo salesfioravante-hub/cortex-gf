@@ -1,19 +1,13 @@
 {
-  "asof": "2026-12-24",
+  "asof": "2026-12-25",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
-  "status": "ok",
+  "status": "erro",
   "provider": "multi",
   "notes": [
     "FRED: 0 releases (EUA)",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 1 eventos"
+    "ForexFactory: 0 eventos"
   ],
-  "byCurrency": {
-    "JPY": {
-      "date": "2026-12-24",
-      "title": "BOJ Gov Ueda Speaks",
-      "forecast": ""
-    }
-  }
+  "byCurrency": {}
 }
