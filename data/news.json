@@ -5,6 +5,20 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
+      "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "date": "2026-12-25"
+    },
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Liquidity Indicators in the JGB Markets (November)",
+      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "date": "2026-12-25"
+    },
+    {
       "cur": "EUR",
       "source": "BCE",
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
@@ -33,24 +47,10 @@
       "date": "2026-12-23"
     },
     {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Services Producer Price Index (Nov.)",
-      "link": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-      "date": "2026-12-23"
-    },
-    {
       "cur": "GBP",
       "source": "BoE",
       "title": "Bank of England statement: Persia International Bank Plc",
       "link": "https://www.bankofengland.co.uk/news/2026/december/bank-of-england-statement-persia-international-bank-plc",
-      "date": "2026-12-22"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "date": "2026-12-22"
     },
     {
