@@ -1,13 +1,19 @@
 {
   "asof": "2026-12-27",
   "source": "Calendário econômico (FRED + FMP + ForexFactory)",
-  "status": "erro",
+  "status": "ok",
   "provider": "multi",
   "notes": [
     "FRED: 0 releases (EUA)",
     "FMP(stable): HTTP 402",
     "FMP(v3): HTTP 403 — Legacy Endpoint : Due to Legacy endpoints being no longer supported - This endpoint is onl",
-    "ForexFactory: 0 eventos"
+    "ForexFactory: 1 eventos"
   ],
-  "byCurrency": {}
+  "byCurrency": {
+    "USD": {
+      "date": "2026-12-30",
+      "title": "FOMC Meeting Minutes",
+      "forecast": ""
+    }
+  }
 }
