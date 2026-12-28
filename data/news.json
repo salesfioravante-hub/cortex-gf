@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-27",
+  "asof": "2026-12-28",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
+      "link": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "date": "2026-12-27"
+    },
     {
       "cur": "JPY",
       "source": "BoJ",
@@ -30,13 +37,6 @@
       "source": "BoJ",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
       "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "link": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "date": "2026-12-24"
     },
     {
@@ -118,6 +118,20 @@
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "BOJ opinions: weak yen bolstered case for December hike, but one view allows for rate cuts",
+      "link": "https://investinglive.com/central-banks/boj-opinions-weak-yen-bolstered-case-for-december-hike-but-one-view-allows-for-rate-cuts/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Japan factory output rises just 0.2% in November, missing forecasts as retail sales lag",
+      "link": "https://investinglive.com/news/japan-factory-output-rises-just-0-2-in-november-missing-forecasts-as-retail-sales-lag/",
+      "date": "2026-12-27"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -207,20 +221,6 @@
       "source": "ForexLive",
       "title": "Trump says he will sign sweeping chip export controls. US stocks move lower",
       "link": "https://investinglive.com/news/trump-says-he-will-sign-sweeping-chip-export-controls-us-stocks-move-lower/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Santa Claus rally gets off to a running start, but key technical hurdles remain",
-      "link": "https://investinglive.com/stocks/santa-claus-rally-gets-off-to-a-running-start-but-key-technical-hurdles-remain/",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Trump 1.0 vs. Biden vs. Trump 2.0 — How do GDP growth and inflation stack up?",
-      "link": "https://investinglive.com/news/trump-1-0-vs-biden-vs-trump-2-0-how-do-gdp-growth-and-inflation-stack-up/",
       "date": "2026-12-24"
     }
   ]
