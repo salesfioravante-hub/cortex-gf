@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-28",
+  "asof": "2026-12-29",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2611.pdf",
+      "date": "2026-12-28"
+    },
     {
       "cur": "JPY",
       "source": "BoJ",
@@ -30,13 +37,6 @@
       "source": "BCE",
       "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-      "date": "2026-12-24"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "link": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "date": "2026-12-24"
     },
     {
@@ -121,6 +121,62 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "Goldman sees no US recession if AI spending slumps, but stocks are the weak link",
+      "link": "https://investinglive.com/stocks/goldman-sees-no-us-recession-if-ai-spending-slumps-but-stocks-are-the-weak-link/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Two tankers struck near Oman in Strait of Hormuz, testing oil market's calm",
+      "link": "https://investinglive.com/commodities/two-tankers-struck-near-oman-in-strait-of-hormuz-testing-oil-market-s-calm/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Five companies are driving 55% of America's investment surge. History has seen the like",
+      "link": "https://investinglive.com/stock-market-update/five-companies-are-driving-55-of-america-s-investment-surge-history-has-seen-the-like/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China vows chip-law retaliation, but January 10 is the first real rare earth test",
+      "link": "https://investinglive.com/stocks/china-vows-chip-law-retaliation-but-january-10-is-the-first-real-rare-earth-test/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Americas FX news wrap 28 Dec: US stocks fall as chip concerns temper Santa Claus rally",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Economic and event calendar in Asia Tuesday, December 29, 2026: all eyes on the warmonger",
+      "link": "https://investinglive.com/commodities/economic-and-event-calendar-in-asia-tuesday-december-29-2026-all-eyes-on-the-warmonger/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Bitcoin falls below the 100-hour MA, but buyers hold the 200-hour MA",
+      "link": "https://investinglive.com/cryptocurrency/bitcoin-falls-below-the-100-hour-ma-but-buyers-hold-the-200-hour-ma/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nasdaq composite tests key swing area after falling short of the 200-day MA",
+      "link": "https://investinglive.com/technical-analysis/nasdaq-tests-key-swing-area-after-falling-short-of-the-200-day-ma/",
+      "date": "2026-12-28"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "Dallas Fed December manufacturing business index -1.9 vs +6.8 prior",
       "link": "https://investinglive.com/news/dallas-fed-december-manufacturing-business-index-1-9-vs-6-8-prior/",
       "date": "2026-12-28"
@@ -165,62 +221,6 @@
       "source": "ForexLive",
       "title": "How a Demo Trading Account Helps Explain Order Execution",
       "link": "https://investinglive.com/education/how-a-demo-trading-account-helps-explain-order-execution/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Cubo Markets Closes 2026 With a Brand-New Licence From the Mauritius FSC",
-      "link": "https://investinglive.com/education/cubo-markets-closes-2026-with-a-brand-new-licence-from-the-mauritius-fsc/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "USD/JPY continues to test Tokyo's patience in thin holiday trading",
-      "link": "https://investinglive.com/forex/usd-jpy-continues-to-test-tokyo-s-patience-in-thin-holiday-trading/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Central Bank Decisions in December 2026: Insights from Fortrade",
-      "link": "https://investinglive.com/central-bank-decisions-december-2026-insights-fortrade/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stock market open: A cautious start to the final trading week of the year",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-a-cautious-start-to-the-final-trading-week-of-the-year/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US attack on Cuba more of a headline risk than a macro risk, for now",
-      "link": "https://investinglive.com/news/us-attack-on-cuba-more-of-a-headline-risk-than-a-macro-risk-for-now/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Connecting the dots: Why the bond market could be the first place to spot further trouble in the AI boom",
-      "link": "https://investinglive.com/education/connecting-the-dots-why-the-bond-market-could-be-the-first-place-to-spot-further-trouble-in-the-ai-boom/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Trump turns up the pressure on Cuba. What could it mean for oil, gold, Bitcoin and stocks?",
-      "link": "https://investinglive.com/news/the-potential-war-between-us-and-cuba-and-the-possible-risks/",
-      "date": "2026-12-28"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Market playbook: Three things traders should do before the first trading week of 2027",
-      "link": "https://investinglive.com/education/market-playbook-three-things-traders-should-do-before-the-first-trading-week-of-2027/",
       "date": "2026-12-28"
     }
   ]
