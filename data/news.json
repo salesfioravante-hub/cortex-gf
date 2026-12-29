@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "link": "",
+      "date": "2026-12-29"
+    },
+    {
       "cur": "GBP",
       "source": "BoE",
       "title": "Minutes of the Standards Advisory Panel - November 2026",
@@ -108,16 +115,79 @@
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
       "link": "",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-      "link": "",
-      "date": "2026-12-17"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Stock perps halted at Coinbase and Kalshi: what US traders need to know",
+      "link": "https://investinglive.com/education/stock-perps-halted-at-coinbase-and-kalshi-what-us-traders-need-to-know/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "What happens to bitcoin if Satoshi's $53 billion stash finally moves?",
+      "link": "https://investinglive.com/education/what-happens-to-bitcoin-if-satoshi-s-53-billion-stash-finally-moves/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Private oil inventory survey shows huge headline build vs. draw expected",
+      "link": "https://investinglive.com/commodities/private-oil-inventory-survey-shows-huge-headline-build-vs-draw-expected-0/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Trump weighs return to major Iran combat, but oil slips below $90",
+      "link": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Fed minutes preview: three things to watch as markets bet on a January rate hike",
+      "link": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
+      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "GBPUSD moves lower and tests a key floor. A break below 1.27028 opens the door to the downside.",
+      "link": "https://investinglive.com/technical-analysis/gbpusd-moves-lower-and-tests-a-key-floor-a-break-below-1-27028-opens-the-door-to-the-downside/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Oil  falls for the fourth day as a confounding year winds down",
+      "link": "https://investinglive.com/commodities/oil-falls-for-the-fourth-day-as-a-confounding-year-winds-down/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Gold breaks below another key floor as the dollar and yields move higher",
+      "link": "https://investinglive.com/commodities/gold-breaks-below-another-key-floor-as-the-dollar-and-yields-move-higher/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks close mostly higher as US equities drift lower and yields rise",
+      "link": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
+      "date": "2026-12-29"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -151,76 +221,6 @@
       "source": "ForexLive",
       "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
       "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
-      "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
-      "link": "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stock market open: Mild gains as year-end trading winds down",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-mild-gains-as-year-end-trading-winds-down/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini",
-      "link": "https://investinglive.com/education/prop-trading-fees-why-10-micro-nasdaq-futures-contracts-can-cost-3-7-times-as-much-as-one-e-mini/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Prop trading explained. What happens when your margin level drops from 200% to 100%?",
-      "link": "https://investinglive.com/education/prop-trading-explained-what-happens-when-your-margin-level-drops-from-200-to-100/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Flexible Trading Accounts: How AFC LIVE Gives Traders More Control Over Costs and Leverage",
-      "link": "https://investinglive.com/education/flexible-trading-accounts-how-afc-live-gives-traders-more-control-over-costs-and-leverage/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Some Nasdaq traders may see a sleepy market and short but this analysis and opinion says Long",
-      "link": "https://investinglive.com/technical-analysis/some-nasdaq-traders-may-see-a-sleepy-market-and-short-but-this-analysis-and-opinion-says-long/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Asia stocks shrug off Cuba strikes",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-stocks-shrug-off-cuba-strikes/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Standard Chartered sees gold averaging $4,500 in early 2027, but headwinds remain",
-      "link": "https://investinglive.com/commodities/standard-chartered-sees-gold-averaging-4-500-in-early-2027-but-headwinds-remain/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more",
-      "link": "https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/",
       "date": "2026-12-29"
     }
   ]
