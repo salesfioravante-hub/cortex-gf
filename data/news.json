@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "GBP",
+      "source": "BoE",
+      "title": "Minutes of the Standards Advisory Panel - November 2026",
+      "link": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+      "date": "2026-12-29"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Average Contract Interest Rates on Loans and Discounts (Nov.)",
@@ -89,13 +96,6 @@
       "date": "2026-12-21"
     },
     {
-      "cur": "GBP",
-      "source": "BoE",
-      "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
-      "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
-      "date": "2026-12-18"
-    },
-    {
       "cur": "USD",
       "source": "Fed",
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -118,6 +118,69 @@
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against",
+      "link": "https://investinglive.com/education/nvidia-technical-analysis-converging-5-minute-mas-give-buyers-a-level-to-lean-against/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "EURUSD consolidates between the 200-hour MA and the floor at 1.0662. Which way will it break?",
+      "link": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US indices open little changed",
+      "link": "https://investinglive.com/stocks/us-indices-open-little-changed/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
+      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
+      "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Kickstarting the NA session: Yields move higher as the markets face a growing wall of worry",
+      "link": "https://investinglive.com/news/kickstarting-the-na-session-yields-move-higher-as-the-markets-face-a-growing-wall-of-worry/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX chart of the day: USD/JPY remains the one to watch as intervention risks linger",
+      "link": "https://investinglive.com/forex/fx-chart-of-the-day-usd-jpy-remains-the-one-to-watch-as-intervention-risks-linger/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stock market open: Mild gains as year-end trading winds down",
+      "link": "https://investinglive.com/stocks/european-stock-market-open-mild-gains-as-year-end-trading-winds-down/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Prop trading fees: Why 10 micro Nasdaq futures contracts can cost 3.7 times as much as one E-mini",
+      "link": "https://investinglive.com/education/prop-trading-fees-why-10-micro-nasdaq-futures-contracts-can-cost-3-7-times-as-much-as-one-e-mini/",
+      "date": "2026-12-29"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -158,69 +221,6 @@
       "source": "ForexLive",
       "title": "One ETH whale may be cutting losses as another swaps Bitcoin for more",
       "link": "https://investinglive.com/cryptocurrency/one-eth-whale-may-be-cutting-losses-as-another-swaps-bitcoin-for-more/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Why predicting the economy and predicting the stock market are two different things",
-      "link": "https://investinglive.com/education/why-predicting-the-economy-and-predicting-the-stock-market-are-two-different-things/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "How to find your niche as a prop trader",
-      "link": "https://investinglive.com/education/how-to-find-your-niche-as-a-prop-trader/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "A mystery buyer put $4.2 million into gold tokens in three days",
-      "link": "https://investinglive.com/commodities/a-mystery-buyer-put-4-2-million-into-gold-tokens-in-three-days/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Connecting the dots: Why weak Treasury auctions could become a problem for Wall Street",
-      "link": "https://investinglive.com/education/connecting-the-dots-why-weak-treasury-auctions-could-become-a-problem-for-wall-street/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Oil edges up on Hormuz attacks as US emergency crude falls to lowest on record",
-      "link": "https://investinglive.com/commodities/oil-edges-up-on-hormuz-attacks-as-us-emergency-crude-falls-to-lowest-on-record/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: Going nowhere at $3,600 but sellers still have the upper hand",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-going-nowhere-at-3-600-but-sellers-still-have-the-upper-hand/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX option expiries for 29 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-29-december-10am-new-york-cut/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "PBOC sets USD/ CNY reference rate for today at 6.7002 (vs. estimate at 6.6821)",
-      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-7002-vs-estimate-at-6-6821/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Ethereum's 2027 security upgrade: safer signatures first, faster transactions later",
-      "link": "https://investinglive.com/cryptocurrency/ethereum-s-2027-security-upgrade-safer-signatures-first-faster-transactions-later/",
       "date": "2026-12-29"
     }
   ]
