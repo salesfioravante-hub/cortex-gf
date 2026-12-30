@@ -1,9 +1,16 @@
 {
-  "asof": "2026-12-29",
+  "asof": "2026-12-30",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
   "items": [
+    {
+      "cur": "JPY",
+      "source": "BoJ",
+      "title": "Payment and Settlement Statistics (Nov.)",
+      "link": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2611.pdf",
+      "date": "2026-12-30"
+    },
     {
       "cur": "USD",
       "source": "Fed",
@@ -37,13 +44,6 @@
       "source": "BoJ",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
       "link": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
-      "date": "2026-12-25"
-    },
-    {
-      "cur": "JPY",
-      "source": "BoJ",
-      "title": "Liquidity Indicators in the JGB Markets (November)",
-      "link": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "date": "2026-12-25"
     },
     {
@@ -121,6 +121,83 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
+      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FX option expiries for 30 December 10am New York cut",
+      "link": "https://investinglive.com/orders/fx-option-expiries-for-30-december-10am-new-york-cut/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
+      "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "The US economy looks fine. That may not protect your shares",
+      "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Hedge funds are betting big against the euro. Don't assume a rebound is due",
+      "link": "https://investinglive.com/education/hedge-funds-are-betting-big-against-the-euro-don-t-assume-a-rebound-is-due/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "China's 2027 subsidies favour EVs over fridges, phones and petrol cars",
+      "link": "https://investinglive.com/stocks/china-s-2027-subsidies-favour-evs-over-fridges-phones-and-petrol-cars/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC sets USD/ CNY reference rate for today at 6.6998 (vs. estimate at 6.6802)",
+      "link": "https://investinglive.com/central-banks/pboc-sets-usd-cny-reference-rate-for-today-at-6-6998-vs-estimate-at-6-6802/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "10 stocks make up a third of the US market. Do their profits justify it?",
+      "link": "https://investinglive.com/stocks/10-stocks-make-up-a-third-of-the-us-market-do-their-profits-justify-it/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "PBOC is expected to set the USD/CNY reference rate at 6.6802 – Reuters estimate",
+      "link": "https://investinglive.com/central-banks/pboc-is-expected-to-set-the-usd-cny-reference-rate-at-6-6802-reuters-estimate/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Why is March Brent cheaper than February? Oil's $2 price gap explained",
+      "link": "https://investinglive.com/education/why-is-march-brent-cheaper-than-february-oil-s-2-price-gap-explained/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Burry says the AI bubble has burst. So why isn't he shorting Nvidia?",
+      "link": "https://investinglive.com/stocks/burry-says-the-ai-bubble-has-burst-so-why-isn-t-he-shorting-nvidia/",
+      "date": "2026-12-29"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "Stock perps halted at Coinbase and Kalshi: what US traders need to know",
       "link": "https://investinglive.com/education/stock-perps-halted-at-coinbase-and-kalshi-what-us-traders-need-to-know/",
       "date": "2026-12-29"
@@ -144,83 +221,6 @@
       "source": "ForexLive",
       "title": "Trump weighs return to major Iran combat, but oil slips below $90",
       "link": "https://investinglive.com/commodities/trump-weighs-return-to-major-iran-combat-but-oil-slips-below-90/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Fed minutes preview: three things to watch as markets bet on a January rate hike",
-      "link": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Americas FX news wrap 29 Dec: It’s a Wrap: US stocks slip as the 10-year yield extends above 5%. Gold and Bitcoin tumble",
-      "link": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-29-dec-it-s-a-wrap-us-stocks-slip-as-the-10-year-yield-extends-above-5-gold-and-bitcoin-tumble/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "GBPUSD moves lower and tests a key floor. A break below 1.27028 opens the door to the downside.",
-      "link": "https://investinglive.com/technical-analysis/gbpusd-moves-lower-and-tests-a-key-floor-a-break-below-1-27028-opens-the-door-to-the-downside/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Oil  falls for the fourth day as a confounding year winds down",
-      "link": "https://investinglive.com/commodities/oil-falls-for-the-fourth-day-as-a-confounding-year-winds-down/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold breaks below another key floor as the dollar and yields move higher",
-      "link": "https://investinglive.com/commodities/gold-breaks-below-another-key-floor-as-the-dollar-and-yields-move-higher/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stocks close mostly higher as US equities drift lower and yields rise",
-      "link": "https://investinglive.com/stocks/european-stocks-close-mostly-higher-as-us-equities-drift-lower-and-yields-rise/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Nvidia technical analysis: Converging 5-minute MAs give buyers a level to lean against",
-      "link": "https://investinglive.com/education/nvidia-technical-analysis-converging-5-minute-mas-give-buyers-a-level-to-lean-against/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "EURUSD consolidates between the 200-hour MA and the floor at 1.0662. Which way will it break?",
-      "link": "https://investinglive.com/education/eurusd-consolidates-between-the-200-hour-ma-and-the-floor-at-1-0662-which-way-will-it-break/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "US indices open little changed",
-      "link": "https://investinglive.com/stocks/us-indices-open-little-changed/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Case Schiller home price index +0.2% vs 0.1% estimate. YoY 2.4% vs 2.6% last month.",
-      "link": "https://investinglive.com/news/case-schiller-home-price-index-0-2-vs-0-1-estimate-yoy-2-4-vs-2-6-last-month/",
-      "date": "2026-12-29"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Goldman Sachs: AI is adding half a point to US core inflation but it won't last",
-      "link": "https://investinglive.com/stocks/goldman-sachs-ai-is-adding-half-a-point-to-us-core-inflation-but-it-won-t-last/",
       "date": "2026-12-29"
     }
   ]
