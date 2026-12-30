@@ -1,76 +1,76 @@
 {
-  "asof": "2026-12-21",
+  "asof": "2026-12-28",
   "source": "CFTC Commitments of Traders (Legacy Futures-Only)",
   "status": "ok",
   "report": "noncommercial net (large speculators)",
   "byAsset": {
     "EURUSD": {
       "pts": -1,
-      "index": 22
+      "index": 21
     },
     "GBPUSD": {
       "pts": -1,
-      "index": 35
+      "index": 40
     },
     "AUDUSD": {
       "pts": -1,
-      "index": 32
+      "index": 31
     },
     "NZDUSD": {
       "pts": -1,
-      "index": 21
+      "index": 23
     },
     "USDCAD": {
       "pts": 1,
-      "index": 89
+      "index": 88
     },
     "USDJPY": {
       "pts": 1,
-      "index": 89
+      "index": 88
     },
     "USDCHF": {
       "pts": 0,
-      "index": 89
+      "index": 88
     },
     "AUDJPY": {
       "pts": 0,
-      "index": 32
+      "index": 31
     },
     "NZDJPY": {
       "pts": 0,
-      "index": 21
+      "index": 23
     },
     "AUDCAD": {
       "pts": 0,
-      "index": 32
+      "index": 31
     },
     "EURCHF": {
       "pts": -1,
-      "index": 22
+      "index": 21
     },
     "XAUUSD": {
       "pts": -1,
-      "index": 21
+      "index": 19
     },
     "XAGUSD": {
       "pts": -2,
       "index": 0
     },
     "USOIL": {
-      "pts": -1,
+      "pts": -2,
       "index": 0
     },
     "US500": {
       "pts": -1,
-      "index": 36
+      "index": 28
     },
     "USTEC": {
       "pts": 1,
-      "index": 83
+      "index": 82
     },
     "US30": {
       "pts": 0,
-      "index": 47
+      "index": 48
     }
   }
 }

@@ -5,6 +5,13 @@
   "provider": "RSS BC",
   "items": [
     {
+      "cur": "USD",
+      "source": "Fed",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "link": "",
+      "date": "2026-12-30"
+    },
+    {
       "cur": "JPY",
       "source": "BoJ",
       "title": "Payment and Settlement Statistics (Nov.)",
@@ -108,16 +115,79 @@
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
       "link": "",
       "date": "2026-12-17"
-    },
-    {
-      "cur": "USD",
-      "source": "Fed",
-      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-      "link": "",
-      "date": "2026-12-17"
     }
   ],
   "ticker": [
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Google’s Gemini AI code was stolen. Wall Street still doesn’t know how bad it is",
+      "link": "https://investinglive.com/news/google-s-gemini-ai-code-was-stolen-wall-street-still-doesn-t-know-how-bad-it-is/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+      "link": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "FOMC meeting minutes ahead. Stocks under pressure and near the lows for the day.",
+      "link": "https://investinglive.com/central-banks/fomc-meeting-minutes-ahead-stocks-under-pressure-and-near-the-lows-for-the-day/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "European stocks rise as US stocks slide",
+      "link": "https://investinglive.com/news/european-stocks-rise-as-us-stocks-slide/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "US crude oil inventories rise 4.960M vs -2.100M expected",
+      "link": "https://investinglive.com/commodities/us-crude-oil-inventories-rise-4-960m-vs-2-100m-expected/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Kremlin: New round of Ukraine talks in Abu Dhabi as early as January",
+      "link": "https://investinglive.com/news/kremlin-new-round-of-ukraine-talks-in-abu-dhabi-as-early-as-january/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "USDCHF moves above key hourly moving averages. Stay above keeps the buyers in control.",
+      "link": "https://investinglive.com/technical-analysis/usdchf-moves-above-key-hourly-moving-averages-stay-above-keeps-the-buyers-in-control/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "USDJPY races lower on intervention fears, but bounces.  The 100-hour MA is now the next battle zone.",
+      "link": "https://investinglive.com/technical-analysis/usdjpy-races-lower-on-intervention-fears-but-bounces-the-100-hour-ma-is-now-the-next-battle-zone/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "EURUSD breaks the floor. Sellers take control.",
+      "link": "https://investinglive.com/technical-analysis/eurusd-breaks-the-floor-sellers-take-control/",
+      "date": "2026-12-30"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+      "link": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+      "date": "2026-12-30"
+    },
     {
       "cur": "MKT",
       "source": "ForexLive",
@@ -151,76 +221,6 @@
       "source": "ForexLive",
       "title": "Spain inflation eases more than expected in December but core pressures persist",
       "link": "https://investinglive.com/news/spain-inflation-eases-more-than-expected-in-december-but-core-pressures-persist/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "UK house prices slip into annual decline as housing market ends 2026 on a soft note",
-      "link": "https://investinglive.com/news/uk-house-prices-slip-into-annual-decline-as-housing-market-ends-2026-on-a-soft-note/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold's December seasonality looks set to fall flat, will January suffer the same fate?",
-      "link": "https://investinglive.com/commodities/gold-s-december-seasonality-looks-set-to-fall-flat-will-january-suffer-the-same-fate/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Is the Santa Claus rally already running out of Christmas cheer?",
-      "link": "https://investinglive.com/stocks/is-the-santa-claus-rally-already-running-out-of-christmas-cheer/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Gold chart of the day: The $3,500 mark is starting to look a little too close for comfort",
-      "link": "https://investinglive.com/commodities/gold-chart-of-the-day-the-3-500-mark-is-starting-to-look-a-little-too-close-for-comfort/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
-      "link": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "FX option expiries for 30 December 10am New York cut",
-      "link": "https://investinglive.com/orders/fx-option-expiries-for-30-december-10am-new-york-cut/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Is Oracle's $15.7 billion chip loan another case of AI's circular financing?",
-      "link": "https://investinglive.com/education/is-oracle-s-15-7-billion-chip-loan-another-case-of-ai-s-circular-financing/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "The US economy looks fine. That may not protect your shares",
-      "link": "https://investinglive.com/stocks/the-us-economy-looks-fine-that-may-not-protect-your-shares/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Hedge funds are betting big against the euro. Don't assume a rebound is due",
-      "link": "https://investinglive.com/education/hedge-funds-are-betting-big-against-the-euro-don-t-assume-a-rebound-is-due/",
-      "date": "2026-12-30"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "China's 2027 subsidies favour EVs over fridges, phones and petrol cars",
-      "link": "https://investinglive.com/stocks/china-s-2027-subsidies-favour-evs-over-fridges-phones-and-petrol-cars/",
       "date": "2026-12-30"
     }
   ]
