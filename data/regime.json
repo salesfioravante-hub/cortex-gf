@@ -5,23 +5,23 @@
   "series_ok": "7/7",
   "regime": {
     "dxy": "up",
-    "us10y": "up",
+    "us10y": "flat",
     "vix": "normal",
     "growth": "up",
     "infl": "up"
   },
   "commodity": {
     "XAUUSD": {
-      "realYield": -2
+      "realYield": 0
     },
     "XAGUSD": {
-      "realYield": -1
+      "realYield": 0
     }
   },
   "values": {
     "vix": 16.82,
     "dxy": 125.3748,
-    "us10y": 5.07,
-    "realyield": 2.89
+    "us10y": 5.06,
+    "realyield": 2.9
   }
 }
