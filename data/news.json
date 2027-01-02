@@ -1,5 +1,5 @@
 {
-  "asof": "2027-01-01",
+  "asof": "2027-01-02",
   "source": "Bancos centrais (RSS) + mercado (ForexLive/FXStreet)",
   "status": "ok",
   "provider": "RSS BC",
@@ -121,6 +121,20 @@
     {
       "cur": "MKT",
       "source": "ForexLive",
+      "title": "US and Israel launch fresh strikes on Iran, reportedly target Supreme Leader Khamenei",
+      "link": "https://investinglive.com/news/us-and-israel-launch-fresh-strikes-on-iran-reportedly-target-supreme-leader-khamenei/",
+      "date": "2027-01-02"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
+      "title": "Trump expected to authorize more strikes on Iran - report",
+      "link": "https://investinglive.com/news/trump-expected-to-authorize-more-strikes-on-iran-report/",
+      "date": "2027-01-01"
+    },
+    {
+      "cur": "MKT",
+      "source": "ForexLive",
       "title": "Silver is gaining ground on gold. Is it time to consider a pair trade?",
       "link": "https://investinglive.com/commodities/silver-is-gaining-ground-on-gold-is-it-time-to-consider-a-pair-trade/",
       "date": "2027-01-01"
@@ -207,20 +221,6 @@
       "source": "ForexLive",
       "title": "Oil prices surge as Iran warns against fresh US military strikes",
       "link": "https://investinglive.com/commodities/oil-prices-surge-as-iran-warns-against-fresh-us-military-strikes/",
-      "date": "2026-12-31"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "Chart of the day: EUR/USD just can't catch a break as 1.0500 looms",
-      "link": "https://investinglive.com/technical-analysis/chart-of-the-day-eur-usd-just-can-t-catch-a-break-as-1-0500-looms/",
-      "date": "2026-12-31"
-    },
-    {
-      "cur": "MKT",
-      "source": "ForexLive",
-      "title": "European stock market open: A softer mood on the final trading day of the year",
-      "link": "https://investinglive.com/stocks/european-stock-market-open-a-softer-mood-on-the-final-trading-day-of-the-year/",
       "date": "2026-12-31"
     }
   ]
